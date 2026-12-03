@@ -33,3 +33,14 @@ Use this file to record group meetings, decisions, and progress on the college s
 - **Next steps:**
   - [ ] Task — owner — target date
 - **Links or notes:**
+
+### 2026-12-3 — Brief topic
+
+- **Participants:Abhinav,Brayden **
+- **What we worked on:discussed final project ideas**
+- **Decisions made:**
+- **Next steps:create slideshow **
+  - [ ] Task — owner — target date
+- **Links or notes:**
+
+## Entries
