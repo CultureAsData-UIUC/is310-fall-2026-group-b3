@@ -28,17 +28,7 @@ Links:
 - https://thenilstandard.com/football/teams/texas
 - Milestone 2: [Initial Dataset and Athletic Spending Audit](Abhinav/milestone2.md)
 
-### Vedant
 
-For my project, I want to look at what happens to a college football player’s financial value after college. I will focus on players who move to the NFL and record their college, position, NIL value, NFL Draft result, rookie contract value and signing bonus.
-
-For my audit, I want to look closely at On3’s NIL values. Since an NIL valuation is an estimate, I want to compare it with draft results and rookie contracts to see what that number shows and what it leaves out.
-
-Links:
-
-- https://www.on3.com/nil/rankings/player/nil-valuations/
-- https://www.nfl.com/draft/tracker
-- https://overthecap.com/draft
 
 ### Chenglin
 
