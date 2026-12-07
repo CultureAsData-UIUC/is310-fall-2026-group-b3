@@ -3,7 +3,7 @@
 **Student:** Brayden  
 **Project:** Big Ten Athletic Revenue and Financial Reporting  
 **Group Theme:** The Business of College Sports  
-**Status:** My local AI-assisted draft for review; not uploaded.
+**Status:** Initial submission. See the [final dataset and audit](README.md) for the later expansion.
 
 ## Project Overview
 
@@ -126,6 +126,12 @@ Record membership by the relevant year, retain source category names, detect cha
 
 The final presentation should explain where reported revenue comes from and what its categories reveal or conceal, connecting to the group’s spending and payment projects without treating revenue, expenses, valuations, and payments as interchangeable.
 
+## Follow-up to the initial audit plan
+
+The final version added team-assigned and unallocated EADA revenue across the original cohort. A separate Knight audit captures published source categories. The [case review](case_review.md) and [filing ledger](filing_checks.csv) record the evidence, including private schools, close matches and discrepancies. The longer time series remains an extension. It would require historical EADA files, actual period dates, conference membership for each season and checks for category changes.
+
+Lawrence, Gabriel and Tuttle explain why allocation affects comparison. Matheson, O'Connor and Herberger explain why institutional support changes profit calculations. Jones's first-digit results illustrate why an aggregate check does not verify a particular number. The [essay](data-essay.md) applies all three articles and includes full references. A question for feedback is what additional school documentation would justify mapping the EADA unallocated and NCAA non-program-specific categories directly.
+
 ## Sources Used
 
 The dataset uses only these two sources. The methodology and FAQ links below explain Knight-Newhouse’s own data; they are supporting documentation from the same source, not additional datasets.
@@ -135,4 +141,4 @@ The dataset uses only these two sources. The methodology and FAQ links below exp
 
 ## AI Assistance
 
-AI organized the supplied files, checked offline reproduction, created validation and annotation code, and drafted this documentation. Source amounts in the supplied CSV were not replaced with generated figures. See `ai-chat-log.md` for a summary. I am keeping this folder local until I have reviewed it.
+AI organized the supplied files, checked offline reproduction, created validation and annotation code, and drafted this documentation. Source amounts in the supplied CSV were not replaced with generated figures. See `ai-chat-log.md` for a summary. The original work appears in the group repository. See [the AI log](ai-chat-log.md) for the later offline revision.
