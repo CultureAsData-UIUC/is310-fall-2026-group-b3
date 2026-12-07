@@ -10,7 +10,9 @@ This project studies college football guarantee games, especially the financial 
 
 In response to feedback on Milestone 1, I narrowed the initial sample to the **2024 season** and to games in which an **FBS team hosted an FCS team**. One row represents one game. This narrower scope makes it possible to check the sporting record and payout evidence more carefully instead of building a larger dataset with uneven documentation.
 
-The current initial dataset contains **50 manually checked records**, meeting the lower end of the assignment target of approximately 50–100 records. I stopped the initial version at 50 so that each added game could still be checked against a payout source and a game record rather than expanding the sample with uneven evidence. Later versions can continue toward 75–100 records using the same inclusion rules.
+The current dataset contains 50 manually checked records from the 2024 season. The sample is purposive rather than random. The HERO Sports compilation lists 89 reported FCS-versus-FBS payouts for 2024. I began with games toward the higher-paying portion of the HERO Sports list and retained records that met the FBS-home/FCS-away scope and for which I could independently check the game date, teams, and final score. I also included two cases where stronger contract-based evidence was available through FBSchedules.
+
+The 50 records therefore should not be interpreted as the 50 highest-paying games or as a representative sample of every FBS-FCS guarantee game in 2024. Instead, they are a purposive sample weighted toward higher-paying, publicly documented games with enough supporting information to examine both the sporting record and the reported financial arrangement. Some eligible games from the HERO Sports list were not included in this initial sample, so conclusions from this dataset are limited to the games documented here rather than all 2024 guarantee games.
 
 ## Definition and Inclusion Rules
 
@@ -57,11 +59,13 @@ The structured dataset is stored in `guarantee_games.csv`.
 
 A major interpretive decision was to separate `contract_amount_usd`, `reported_amount_usd`, and `actual_payment_evidence`. These values can refer to different things. A journalist's reported payout does not automatically prove that the same amount appears in a signed contract or that the transfer was completed. For example, Southern Illinois' 2024 trip to BYU was reported as producing $560,000 in total, but that figure includes a $425,000 BYU guarantee and $135,000 connected to the previously scheduled Kansas game. Keeping these amounts distinct prevents a complicated financial arrangement from being flattened into one number.
 
+The fields `actual_payment_evidence`, `contract_date`, and `cancellation_terms` are evidence-dependent rather than required for every record. They are included to preserve information when stronger documentation is available, but many records currently remain blank because the public sources do not provide this level of detail. A blank value does not mean that no payment, contract date, or cancellation term existed; it means that I did not find sufficient public evidence to record it confidently. I retain these fields because their absence is itself useful for showing which parts of the financial relationship are difficult to verify.
+
 ## Data Sources
 
 I used multiple types of sources because no single source contains all of the information needed for this project.
 
-- **HERO Sports** provides a 2024 compilation of reported FCS-versus-FBS payouts. I treat these as *reported amounts*, not automatically as contractual or completed payments.
+- **HERO Sports** provides a running compilation of reported 2024 FCS-versus-FBS payouts. The page states that FCS teams played 121 FBS games in 2024 and that HERO Sports aimed to compile as many payout figures as possible, updating the list as additional figures became available. The page also invites readers to send payout information to Sam Herder. Because the compilation does not provide contract-level documentation for every listed amount, I treat figures drawn from it as reported amounts rather than automatically as contractual guarantees or completed payments. I preserve the HERO Sports URL in each relevant row so that the provenance of the reported figure remains visible.
 - **FBSchedules** is useful when its reporting is based on obtained game contracts or school announcements.
 - **Official university athletics pages and box scores** are used to check game dates, locations, and final scores.
 - **CollegeFootballData (CFBD)** will be the main existing dataset audited during the next stage of the project.
@@ -99,7 +103,9 @@ Computation therefore supports consistency checking, but it does not decide what
 
 ## Audit and Connection Plan
 
-I will audit **CollegeFootballData (CFBD)** as the existing representation of college football games. CFBD's Games API represents a game through fields such as season, date, venue, home and away teams, conference and classification, points, line scores, attendance, and other sporting metadata. Its documentation states that games, scores, records, and matchups have broad historical coverage, while also warning that a supported range does not guarantee that every team, game, subdivision, or field is complete.
+I will audit CollegeFootballData (CFBD) as the existing representation of college football games. CFBD's Games API represents a game through fields such as season, date, venue, home and away teams, conference and classification, points, line scores, attendance, and other sporting metadata. Its documentation states that games, scores, records, and matchups have broad historical coverage, while also warning that a supported range does not guarantee that every team, game, subdivision, or field is complete. 
+
+The absence of payout information in CFBD is not treated as an error, but as a consequence of how its schema defines and represents a college football game.
 
 My audit will investigate:
 
@@ -133,13 +139,14 @@ The project changed from the broader idea in Milestone 1 by narrowing the initia
 
 My next steps are to:
 
-1. expand the sample beyond the current 50 records toward 75–100 using the same inclusion rules;
-2. replace reported payout figures with contract-based evidence when accessible without deleting the original reported value;
+1. document the sampling procedure and preserve the current 50-game purposive sample, while considering additional cases only when they add useful evidence or improve coverage;
+2. verify a smaller purposive subset of games in depth, including high, middle, lower, or unusual reported payouts, while preserving the original reported values;
 3. collect contract dates and cancellation terms where the source supports them;
 4. use the CFBD API to retrieve the corresponding standard game records computationally;
-5. standardize team names and match CFBD records to the custom dataset by date and team;
+5. preserve original team names, standardize names for CFBD matching, and record match status and cases that require manual review;
 6. document discrepancies and missing fields found during the audit; and
-7. analyze how the financial representation changes the interpretation of games that otherwise look like ordinary schedule/results records.
+7. analyze how the financial representation changes the interpretation of games that otherwise look like ordinary schedule records.
+8. examine a small set of source-rich games to record how schools or media describe the benefits, risks, and purpose of the guarantee arrangement, including competing interpretations when available.
 
 I may use Python/API requests and pattern matching to make record matching more efficient, but financial evidence will continue to be manually verified because different documents can use the same monetary language to mean different things.
 
@@ -150,6 +157,10 @@ I may use Python/API requests and pattern matching to make record matching more 
 **Faure and Cranor (2010)** examine why FCS institutions participate in "big money" games and identify both financial motivations and possible costs, including lopsided losses and injury concerns. Their work helps frame the payout as part of an institutional decision rather than simply a number attached to a game.
 
 **Toma (2010)** places guarantee games within the broader financial structure of intercollegiate athletics and discusses how smaller programs use these games as a revenue strategy while larger programs benefit from additional home games. This helps connect my individual dataset to the group's larger theme of how money moves through college sports.
+
+## AI Use Statement
+
+I used ChatGPT to help organize ideas, improve some writing, and troubleshoot Python code. I checked the dataset values and source information myself using the cited webpages and documents. I also reviewed and ran the Python code before using the results.
 
 ## References
 
