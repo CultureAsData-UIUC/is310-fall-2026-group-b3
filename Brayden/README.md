@@ -2,7 +2,7 @@
 
 Brayden Levinson | IS310, Group B3 | 2024-25
 
-Start with the [data essay](data-essay.md) or [final dataset](big_ten_finance_final.csv).
+Start with the  [final dataset](big_ten_finance_final.csv).
 
 | File | Purpose |
 |---|---|
