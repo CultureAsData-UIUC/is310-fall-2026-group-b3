@@ -1,23 +1,60 @@
-Total records: 86
-Big Ten schools in this sample: 13
-Years in this sample: 2020-2025
-Full project period: 2015-2025
-Athletic department expense records: 24
-Football spending total records: 26
-Football coaching pay records: 36
-Records with a dollar amount: 85
-Records missing a dollar amount: 1
-Missing amount IDs: ABHI-055
-Records with a source link: 86
-Records with a limitation note: 86
-Duplicate school/year/category records: 0
-Other data problems: 0
-Rows compared in source_checks.csv: 50
-Rows still needing an individual source check: 36
-Differences in source checks: 0
-University of Illinois Urbana-Champaign: 12 FY2024 categories, 100.00% total share
-Purdue University: 12 FY2024 categories, 100.00% total share
+Spending records: 122
+Different schools: 18
 
-These checks look for CSV errors and compare recorded numbers with public tables.
-They do not prove the university's original financial reports are correct.
-Football totals overlap other spending categories, and NIL estimates are different from expenses.
+Data groups (some amounts overlap, so don't add these totals):
+  FY2024 expense categories: 24 rows, 2 schools
+  FY2023-24 football totals: 26 rows, 13 schools
+  FY2020-25 coaching salaries: 36 rows, 6 schools
+  FY2025 department expenses: 36 rows, 18 schools, two sources
+
+Big Ten membership by reporting fiscal year: 122/122 rows match
+  FY2020-24: fourteen member schools; FY2025: eighteen (Oregon, UCLA, USC, Washington joined in August 2024)
+  Membership checks do not mean each sample includes every conference school.
+
+Missing dollar amounts: 3
+EADA FY2025 amounts: 18/18
+Knight-Newhouse FY2025 amounts: 16/18
+Saved public-table transcription checks: 50
+Coaching records matching saved public-chart comparisons: 36/36
+Coaching entries still marked for source review: 0
+
+Illinois FY2024 NCAA report arithmetic checks (saved figures):
+  Facilities, Debt Service, and Equipment: NCAA sum $47,667,874; match
+  Coaches Compensation: NCAA sum $34,593,992; match
+
+Purdue FY2024 NCAA report line checks (saved figures):
+  Knight-Newhouse categories matching the NCAA lines: 12/12
+  NCAA lines add up to $131,292,067; report total expenses $131,292,067
+  Facilities: line 29 $2,520,928, line 34 $14,525,464, line 35 $12,979,231, line 36 $0
+  Third-party coaching pay (line 23): $136,617
+  Illinois's 12 categories add up to $169,474,512
+  The Purdue lines come from the Extra Points Library page, not a PDF of the report.
+
+Interpretive columns:
+  Rows with all five interpretive fields filled in: 122/122
+  EADA 2025 rows flagged in saved group notes as balanced: 8/18
+  The balanced notes were not independently checked against revenue figures in this CSV.
+  These fields are my interpretations, not values reported by the sources.
+
+Illinois FY2025 original NCAA statement, Exhibit I (saved line figures):
+  Facilities, Debt Service, and Equipment: NCAA line sum $43,843,697; Knight-Newhouse $43,843,697
+  Coaches Compensation: NCAA line sum $37,125,493; Knight-Newhouse $37,125,493
+  The original NCAA statement is for the year ended June 30, 2025.
+
+Illinois FY2025 department expenses, EADA versus Knight-Newhouse:
+  EADA: $174,612,181
+  Knight-Newhouse: $189,859,538
+  Difference (Knight minus EADA): $15,247,357
+  The difference alone does not tell me why the reports disagree.
+
+Selected FY2024 category comparisons:
+  FY2024 Facilities, Debt Service, and Equipment: Illinois $47,667,874; Purdue $30,025,623
+  FY2024 Coaches Compensation: Illinois $34,593,992; Purdue $23,298,385
+  Schools with both FY2023 and FY2024 football amounts in this CSV: 12/13
+  Purdue's FY2024 football amount is N/A in the original saved table, though its public Knight profile shows $31,387,598.
+
+Structure or saved-check issues: 0
+The code checks saved figures and does not open live webpages.
+All 36 coaching salary figures matched the six published school tables I compared, with ChatGPT helping check the saved amounts.
+Matching the public tables does not verify the universities' original NCAA reports.
+The original Illinois report checks and the Purdue secondary-source checks are explained in milestone2.md.

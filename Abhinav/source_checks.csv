@@ -1,51 +1,87 @@
-record_id,institution,fiscal_year,source_category,dataset_amount_usd,published_amount_usd,published_share_pct,result,source_url,verification_limit
-ABHI-019,"Indiana University, Bloomington",2023,Total Football Spending,34163990,34163990,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-021,Michigan State University,2023,Total Football Spending,53502288,53502288,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-022,Pennsylvania State University,2023,Total Football Spending,62719789,62719789,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-024,Purdue University,2023,Total Football Spending,31441226,31441226,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-025,"Rutgers, The State University of New Jersey-New Brunswick",2023,Total Football Spending,49499164,49499164,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-027,The Ohio State University,2023,Total Football Spending,72382343,72382343,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-029,University of Illinois Urbana-Champaign,2023,Total Football Spending,35166057,35166057,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-031,University of Iowa,2023,Total Football Spending,45560483,45560483,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-032,"University of Maryland, College Park",2023,Total Football Spending,33999400,33999400,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-034,University of Michigan,2023,Total Football Spending,67845879,67845879,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-035,"University of Minnesota, Twin Cities",2023,Total Football Spending,42194127,42194127,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-036,University of Nebraska-Lincoln,2023,Total Football Spending,72796239,72796239,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-037,University of Wisconsin-Madison,2023,Total Football Spending,64357070,64357070,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-038,"Indiana University, Bloomington",2024,Total Football Spending,61588425,61588425,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-040,Michigan State University,2024,Total Football Spending,58600073,58600073,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-041,Pennsylvania State University,2024,Total Football Spending,64463970,64463970,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-042,Purdue University,2024,Athletic Student Aid,12840913,12840913,9.78,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-043,Purdue University,2024,Coaches Compensation,23298385,23298385,17.75,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-044,Purdue University,2024,Competition Guarantees - Expenses,2391152,2391152,1.82,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-045,Purdue University,2024,Excess Transfers Back,0,0,0.00,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-046,Purdue University,2024,"Facilities, Debt Service, and Equipment",30025623,30025623,22.87,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-047,Purdue University,2024,Game Expenses and Travel,13628511,13628511,10.38,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-048,Purdue University,2024,Medical,1970292,1970292,1.50,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-049,Purdue University,2024,Non-Coaching Athletics Staff Compensation,24182293,24182293,18.42,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-050,Purdue University,2024,Other Expenses,15586409,15586409,11.87,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-051,Purdue University,2024,Recruiting,3218903,3218903,2.45,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-052,Purdue University,2024,Student-Athlete Meals (Non-Travel),4079818,4079818,3.11,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-053,Purdue University,2024,Total Coaching Severance,69768,69768,0.05,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-055,Purdue University,2024,Total Football Spending,,N/A,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-056,"Rutgers, The State University of New Jersey-New Brunswick",2024,Total Football Spending,64414464,64414464,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-058,The Ohio State University,2024,Total Football Spending,78586384,78586384,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-059,University of Illinois Urbana-Champaign,2024,Athletic Student Aid,12191966,12191966,7.19,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-060,University of Illinois Urbana-Champaign,2024,Coaches Compensation,34593992,34593992,20.41,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-061,University of Illinois Urbana-Champaign,2024,Competition Guarantees - Expenses,3596315,3596315,2.12,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-062,University of Illinois Urbana-Champaign,2024,Excess Transfers Back,0,0,0.00,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-063,University of Illinois Urbana-Champaign,2024,"Facilities, Debt Service, and Equipment",47667874,47667874,28.13,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-064,University of Illinois Urbana-Champaign,2024,Game Expenses and Travel,13340392,13340392,7.87,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-065,University of Illinois Urbana-Champaign,2024,Medical,3038584,3038584,1.79,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-066,University of Illinois Urbana-Champaign,2024,Non-Coaching Athletics Staff Compensation,31092005,31092005,18.35,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-067,University of Illinois Urbana-Champaign,2024,Other Expenses,15245189,15245189,9.00,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-068,University of Illinois Urbana-Champaign,2024,Recruiting,3570247,3570247,2.11,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-069,University of Illinois Urbana-Champaign,2024,Student-Athlete Meals (Non-Travel),4291529,4291529,2.53,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-070,University of Illinois Urbana-Champaign,2024,Total Coaching Severance,846419,846419,0.50,MATCH,https://knightnewhousedata.org/reports/58d7a6f8,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-072,University of Illinois Urbana-Champaign,2024,Total Football Spending,38984930,38984930,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-074,University of Iowa,2024,Total Football Spending,55519659,55519659,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-075,"University of Maryland, College Park",2024,Total Football Spending,37007117,37007117,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-077,University of Michigan,2024,Total Football Spending,72404170,72404170,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-078,"University of Minnesota, Twin Cities",2024,Total Football Spending,47350139,47350139,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-079,University of Nebraska-Lincoln,2024,Total Football Spending,84059267,84059267,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
-ABHI-080,University of Wisconsin-Madison,2024,Total Football Spending,49682268,49682268,,MATCH,https://knightnewhousedata.org/reports/3c45c499,"Compared with a public Knight-Newhouse table, not the original university filing"
+record_id,check_type,amount_in_source_usd,share_in_source_pct,result,source_url
+ABHI-019,public_table,34163990,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-021,public_table,53502288,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-022,public_table,62719789,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-024,public_table,31441226,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-025,public_table,49499164,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-027,public_table,72382343,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-029,public_table,35166057,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-031,public_table,45560483,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-032,public_table,33999400,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-034,public_table,67845879,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-035,public_table,42194127,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-036,public_table,72796239,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-037,public_table,64357070,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-038,public_table,61588425,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-040,public_table,58600073,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-041,public_table,64463970,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-042,public_table,12840913,9.78,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-043,public_table,23298385,17.75,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-044,public_table,2391152,1.82,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-045,public_table,0,0.00,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-046,public_table,30025623,22.87,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-047,public_table,13628511,10.38,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-048,public_table,1970292,1.50,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-049,public_table,24182293,18.42,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-050,public_table,15586409,11.87,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-051,public_table,3218903,2.45,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-052,public_table,4079818,3.11,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-053,public_table,69768,0.05,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-055,public_table,,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-056,public_table,64414464,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-058,public_table,78586384,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-059,public_table,12191966,7.19,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-060,public_table,34593992,20.41,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-061,public_table,3596315,2.12,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-062,public_table,0,0.00,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-063,public_table,47667874,28.13,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-064,public_table,13340392,7.87,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-065,public_table,3038584,1.79,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-066,public_table,31092005,18.35,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-067,public_table,15245189,9.00,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-068,public_table,3570247,2.11,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-069,public_table,4291529,2.53,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-070,public_table,846419,0.50,match,https://knightnewhousedata.org/reports/58d7a6f8
+ABHI-072,public_table,38984930,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-074,public_table,55519659,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-075,public_table,37007117,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-077,public_table,72404170,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-078,public_table,47350139,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-079,public_table,84059267,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-080,public_table,49682268,,match,https://knightnewhousedata.org/reports/3c45c499
+ABHI-001,coaching_chart,19189126,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-002,coaching_chart,10669358,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-003,coaching_chart,18058007,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-004,coaching_chart,8919449,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-005,coaching_chart,14183939,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-006,coaching_chart,15795423,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
+ABHI-007,coaching_chart,12289682,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-008,coaching_chart,9229104,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-009,coaching_chart,20937472,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-010,coaching_chart,9324510,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-011,coaching_chart,13371696,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-012,coaching_chart,17431948,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
+ABHI-013,coaching_chart,17232135,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-014,coaching_chart,10074017,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-015,coaching_chart,22391383,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-016,coaching_chart,10963720,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-017,coaching_chart,19082369,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-018,coaching_chart,17421486,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
+ABHI-020,coaching_chart,18179629,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-023,coaching_chart,11025689,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-026,coaching_chart,24302178,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-028,coaching_chart,12244759,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-030,coaching_chart,17946610,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-033,coaching_chart,21260506,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
+ABHI-039,coaching_chart,15774272,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-054,coaching_chart,10087514,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-057,coaching_chart,30576162,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-071,coaching_chart,15136621,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-073,coaching_chart,21026387,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-076,coaching_chart,22929407,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
+ABHI-081,coaching_chart,16330866,,match,https://knightnewhousedata.org/fbs/big-ten/michigan-state-university
+ABHI-082,coaching_chart,13262668,,match,https://knightnewhousedata.org/fbs/big-ten/purdue-university
+ABHI-083,coaching_chart,33096548,,match,https://knightnewhousedata.org/fbs/big-ten/ohio-state-university
+ABHI-084,coaching_chart,16457750,,match,https://knightnewhousedata.org/fbs/big-ten/university-illinois-urbana-champaign
+ABHI-085,coaching_chart,20497858,,match,https://knightnewhousedata.org/fbs/big-ten/university-iowa
+ABHI-086,coaching_chart,17230066,,match,https://knightnewhousedata.org/fbs/big-ten/university-michigan
