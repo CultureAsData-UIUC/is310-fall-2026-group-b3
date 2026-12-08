@@ -2,19 +2,6 @@
 
 Use this log to record meetings, decisions, and progress on the college sports finance project. Add an entry after each meeting or major work session. Keep entries in chronological order and link to relevant files, issues, or sources when available.
 
-## Log Entry Template
-
-### YYYY-MM-DD - Meeting topic
-
-- **Participants:**
-- **What we worked on:**
-- **Contributions:**
-- **Decisions made:**
-- **Next steps:**
-  - [ ] Task (owner and target date, if known)
-- **Links or notes:**
-
-## Entries
 
 ### 2026-10-06 - Project Topic Feedback
 
