@@ -1,6 +1,6 @@
 # Group Theme: The Business of College Sports
 
-Our group wants to study how money moves through college sports. We will look at where athletic departments get their money, what they spend it on, what happens to an athlete’s financial value after college and how smaller schools get paid to play bigger programs. We also want to show why one total number does not always tell the full story. Schools can report similar revenue while making and spending their money in different ways. Our main focus will be college sports finances, NIL, athlete outcomes and payments between schools. Fan culture, normal sports statistics and unrelated professional sports will be outside our scope.
+Our group wants to study how money moves through college sports. We will look at where athletic departments get their money, what they spend it on, what happens to an athlete’s financial value after college and how smaller schools get paid to play bigger programs. We also want to show why one total number does not always tell the full story. Schools can report similar revenue while making and spending their money in different ways. Our main focus will be college sports finances, NIL, athlete outcomes and payments between schools. Fan culture, normal sports statistics and unrelated professional sports will be outside our scope .
 
 ## Individual Ideas
 
