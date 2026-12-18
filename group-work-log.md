@@ -21,8 +21,8 @@ Use this log to record meetings, decisions, and progress on the college sports f
 - **Participants:** Abhinav, Brayden, and Chenglin
 - **What we worked on:** We discussed our individual research and used what we found to come up with four principles for working with college sports financial records.
 - **Contributions:**
-  - **Brayden:** Came up with Principle 1, understanding what the numbers mean before comparing them. His idea came from seeing different revenue totals for the same school in EADA and Knight-Newhouse.
-  - **Abhinav:** Came up with Principle 2, understanding who's paying and where the money goes. His research showed how one spending category can group several different expenses together.
+  - **Brayden:** Came up with Principle 2, understanding what the numbers mean before comparing them. His idea came from seeing different revenue totals for the same school in EADA and Knight-Newhouse.
+  - **Abhinav:** Came up with Principle 1, understanding who's paying and where the money goes. His research showed how one spending category can group several different expenses together.
   - **Chenglin:** Came up with Principle 3, explaining what's missing from the data. His research showed that many football game payouts had limited documentation.
   - **Group:** Came up with Principle 4, using code to check the data and reviewing the original sources to understand the results.
 - **Next steps:** Turn the principles and research examples into slides.
@@ -44,3 +44,17 @@ Use this log to record meetings, decisions, and progress on the college sports f
 - **Participants:** Abhinav, Brayden, and Chenglin
 - **What we worked on:** We figured out who would present each part of the slideshow, practiced our speaking parts, and made final edits before the presentation.
 - **Next steps:** Turn in the slideshow, individual projects, and essay.
+
+ ### 2026-12-08 - Final Group Presentation
+
+- **Participants:** Abhinav, Brayden, and Chenglin
+- **What we worked on:** We presented our four group principles in class and used examples from our individual research to explain how we came up with them.
+- **Next steps:** Finish our individual datasets, audits, data essays and documentation for the final submission.
+
+### 2026-12-18 - Final Project Preparation
+
+- **Contributions:**
+  - **Abhinav:** Finished his spending dataset, audit, data essay and documentation. Updated the main group README and organized the group project links.
+  - **Brayden:** Finished his athletic revenue dataset, audit, data essay, notebook and documentation.
+  - **Chenglin:** Continued working on his final guarantee games project.
+- **Next steps:** Finish uploading the remaining project files and check the repository before submitting.
