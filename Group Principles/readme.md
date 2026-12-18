@@ -1,7 +1,5 @@
 # IS 310 Group B3: Group Principles
 
-# IS 310 Group B3: Group Principles
-
 This folder contains our written group principles and the slides from our final presentation, The Business of College Sports, which we presented in class on December 8, 2026.
 
 We came up with these four principles based on our individual research, data audits and group discussions throughout the semester.
