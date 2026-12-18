@@ -152,8 +152,35 @@ def main():
                     coaching_matched += 1
             elif check["result"] == "difference":
                 completed += 1
+                problems.append(record_id + ": flagged coaching difference")
             else:
                 problems.append(record_id + ": unknown review status")
+
+    if pending:
+        problems.append(f"{pending} coaching checks still pending")
+    if completed != 86:
+        problems.append(f"Expected 86 completed saved checks, found {completed}")
+
+    # Rebuild the Illinois football coaching totals from the football column.
+    # Do not add department amounts or non-football bonuses from line 42A.
+    report_lines = load_csv("report_lines.csv")
+    coaches = [r for r in rows if r["analysis_subset"] == "football_coaching_compensation"]
+    if any(r["ncaa_report_lines"] != "22, 23, 41A (football column)" for r in coaches):
+        problems.append("Check the NCAA line references for football coaching")
+    coaching_notes = []
+    for year in ("2024", "2025"):
+        parts = [r for r in report_lines if r["school"] == "Illinois"
+                 and r["scope"] == "football" and r["fiscal_year"] == year
+                 and r["line"] in {"22", "23", "41A"}]
+        if Counter(r["line"] for r in parts) != Counter(["22", "23", "41A"]):
+            problems.append("Missing or repeated Illinois coaching line in " + year)
+            continue
+        total = sum(int(r["amount_usd"]) for r in parts)
+        values = [r["amount_usd"] for r in coaches if r["fiscal_year"] == year
+                  and r["school"] == "University of Illinois Urbana-Champaign"]
+        if values != [str(total)]:
+            problems.append("Illinois football coaching total differs in " + year)
+        coaching_notes.append(f"  FY{year} football, lines 22 + 23 + 41A: {money(str(total))}")
 
     # Keep the 2024 expense categories separate from the other totals.
     dept = {(r["school"], r["category"]): r for r in rows if r["analysis_subset"] == "department_categories"}
@@ -267,6 +294,9 @@ def main():
         f"Coaching records matching saved public-chart comparisons: {coaching_matched}/36",
         f"Coaching entries still marked for source review: {pending}",
         "",
+        "Illinois football coaching compensation (saved university report figures):",
+        *coaching_notes,
+        "",
         "Illinois FY2024 NCAA report arithmetic checks (saved figures):",
         *[f"  {cat}: NCAA sum {money(str(total))}; {'match' if matched else 'DIFFERENCE'}" for cat,total,matched in ncaa_check_results],
         "",
@@ -303,7 +333,7 @@ def main():
         "",
         f"Structure or saved-check issues: {len(problems)}",
         "The code checks saved figures and does not open live webpages.",
-        "All 36 coaching salary figures matched the six published school tables I compared, with ChatGPT helping check the saved amounts.",
+        f"Saved coaching chart matches: {coaching_matched} of {len(coaches)}. See ai-use-log.md for assistance details.",
         "Matching the public tables does not verify the universities' original NCAA reports.",
         "The original Illinois report checks and the Purdue secondary-source checks are explained in milestone2.md.",
     ]

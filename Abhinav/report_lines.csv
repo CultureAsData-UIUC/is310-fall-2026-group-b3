@@ -1,0 +1,23 @@
+school,fiscal_year,scope,line,description,amount_usd,evidence,pdf_page,source_url
+Illinois,2024,department,29,"Equipment, uniforms and supplies",3072913,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2024,department,34,"Facilities debt service, leases and rental fees",19985106,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2024,department,35,Direct overhead and administrative expenses,24609855,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2024,department,36,Indirect institutional support,0,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Purdue,2024,department,29,"Equipment, uniforms and supplies",2520928,saved secondary figures from Milestone 2,,https://library.extrapointsmb.com/view/6663
+Purdue,2024,department,34,"Facilities debt service, leases and rental fees",14525464,saved secondary figures from Milestone 2,,https://library.extrapointsmb.com/view/6663
+Purdue,2024,department,35,Direct overhead and administrative expenses,12979231,saved secondary figures from Milestone 2,,https://library.extrapointsmb.com/view/6663
+Purdue,2024,department,36,Indirect institutional support,0,saved secondary figures from Milestone 2,,https://library.extrapointsmb.com/view/6663
+Illinois,2025,department,29,"Equipment, uniforms and supplies",2585157,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,department,34,"Facilities debt service, leases and rental fees",17770740,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,department,35,Direct overhead and administrative expenses,15533515,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,department,36,Indirect institutional support,0,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,department,35A,Facilities maintenance and operations,7954285,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2024,football,35,Direct overhead and administrative expenses,650318,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2024,non-program-specific,35,Direct overhead and administrative expenses,23064256,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2024,football,22,"University and related entities, coaching pay and benefits",15136621,university report,80,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=80
+Illinois,2024,football,23,Guaranteed third-party coaching compensation,0,university report,80,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=80
+Illinois,2024,football,41A,Postseason football coaching compensation and bonuses,0,university report,81,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf#page=81
+Illinois,2025,football,22,"University and related entities, coaching pay and benefits",15546663,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,football,23,Guaranteed third-party coaching compensation,0,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,football,41A,Postseason football coaching compensation and bonuses,911087,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21
+Illinois,2025,department,total,Total operating expenses,189859538,university report,21,https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21

@@ -18,6 +18,10 @@ Saved public-table transcription checks: 50
 Coaching records matching saved public-chart comparisons: 36/36
 Coaching entries still marked for source review: 0
 
+Illinois football coaching compensation (saved university report figures):
+  FY2024 football, lines 22 + 23 + 41A: $15,136,621
+  FY2025 football, lines 22 + 23 + 41A: $16,457,750
+
 Illinois FY2024 NCAA report arithmetic checks (saved figures):
   Facilities, Debt Service, and Equipment: NCAA sum $47,667,874; match
   Coaches Compensation: NCAA sum $34,593,992; match
@@ -55,6 +59,6 @@ Selected FY2024 category comparisons:
 
 Structure or saved-check issues: 0
 The code checks saved figures and does not open live webpages.
-All 36 coaching salary figures matched the six published school tables I compared, with ChatGPT helping check the saved amounts.
+Saved coaching chart matches: 36 of 36. See ai-use-log.md for assistance details.
 Matching the public tables does not verify the universities' original NCAA reports.
 The original Illinois report checks and the Purdue secondary-source checks are explained in milestone2.md.
