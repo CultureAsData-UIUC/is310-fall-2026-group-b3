@@ -103,7 +103,8 @@ We shared our findings with each other and used examples from our individual pro
 
 Our work log includes the dates of our meetings, what we worked on, the decisions we made and what each group member contributed.
 
-[Group Work Log](group-work-log.md)
+- [Written Collective Principles](Group%20Principles/Group-Principles.md)
+- [Final Group Presentation](Group%20Principles/)
 
 ## Repository Organization
 
