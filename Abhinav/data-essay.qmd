@@ -29,7 +29,7 @@ One thing I had a harder time figuring out was who received the money. For examp
 
 I also collected football spending totals for the 13 schools in the 2023 and 2024 table. For coaching compensation, I looked at Illinois, Iowa, Michigan, Michigan State, Ohio State and Purdue from 2020 through 2025. All six were Big Ten members throughout those years, and I wanted to be able to check each number individually.
 
-I expanded my dataset from 86 to 122 records by combining my data with [our group's financial dataset](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/Brayden/big_ten_finance_final.csv). This let me compare 2025 department expenses from Knight-Newhouse and the federal Equity in Athletics Disclosure Act (EADA) database for all 18 schools. Based on my Proffesor Leblanc's feedback, I added an `analysis_subset` column to separate the four comparisons. Football coaching expenses are already included in total football expenses, so adding them together would count some of the same money twice.
+I expanded my dataset from 86 to 122 records by combining my data with [our group's financial dataset](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/Brayden/big_ten_finance_final.csv). This let me compare 2025 department expenses from Knight-Newhouse and the federal Equity in Athletics Disclosure Act (EADA) database for all 18 schools. Based on Professor LeBlanc's feedback, I added an `analysis_subset` column to separate the four comparisons. Football coaching expenses are already included in total football expenses, so adding them together would count some of the same money twice.
 
 ## Auditing Existing Culture as Data
 
@@ -87,7 +87,7 @@ I originally wanted to see which schools spent more, but I ended up spending mos
 - **Notebook and code:** [Jupyter notebook](spending_analysis.ipynb), [Python script](check_dataset.py) and [Validation results](validation_output.txt)
 - **Documentation:** [README](README.md), [Milestone 2 documentation](milestone2.md) and [AI use log](ai-use-log.md)
 - **License and reuse conditions:** The [group license](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/LICENSE) covers original writing, figures and data contributions under CC BY 4.0 and code under the MIT License. Anyone reusing the data should credit the original authors, identify any changes and follow the terms of the original sources.
-- **Suggested citation:** Penaganti, A. (2026, December 18). *What Big Ten spending numbers leave out* [Data essay, dataset and notebook]. IS 310, Group B3, University of Illinois Urbana-Champaign. [Project folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/tree/main/Abhinav).
+- **Suggested citation:** Penaganti, A. (2026, December 18). *What Big Ten Spending Numbers Leave Out* [Data essay, dataset and notebook]. IS 310, Group B3, University of Illinois Urbana-Champaign. [Project folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/tree/main/Abhinav).
 
 ## Works Cited
 
