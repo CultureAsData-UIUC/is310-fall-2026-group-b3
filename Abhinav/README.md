@@ -12,7 +12,7 @@ At first, I thought I would mainly be comparing how much each school spent. As I
 
 - [Data Essay](data-essay.qmd): My final essay explaining my research, findings and what I learned throughout the project.
 - [Athletic Spending Dataset](athletic_spending.csv): My final dataset containing 122 spending records.
-- [Source Checks](source_checks.csv): The comparisons I made between my dataset and the original source figures.
+- [Source Checks](source_checks.csv): The comparisons I made between my dataset and the saved source figures.
 - [Report Lines](report_lines.csv): The individual financial report lines I used for some of my comparisons.
 - [Jupyter Notebook](spending_analysis.ipynb): My calculations, data analysis and visualization.
 - [Python Script](check_dataset.py): The code I used to check my dataset.
@@ -56,10 +56,10 @@ My final dataset has 122 records covering 18 different Big Ten schools. I separa
 
 | Group | Number of Records | What I Compared |
 |---|---:|---|
-| Department Categories | 24 | 12 spending categories for Illinois and Purdue in 2024 |
-| Football Spending | 26 | Football expenses for 13 schools in 2023 and 2024 |
-| Football Coaching Compensation | 36 | Coaching expenses for six schools from 2020 through 2025 |
-| 2025 Department Expenses | 36 | EADA and Knight-Newhouse expenses for all 18 schools |
+| `department_categories` | 24 | 12 spending categories for Illinois and Purdue in 2024 |
+| `football_total` | 26 | Football expenses for 13 schools in 2023 and 2024 |
+| `football_coaching_compensation` | 36 | Coaching expenses for six schools from 2020 through 2025 |
+| `department_expense_totals_2025` | 36 | EADA and Knight-Newhouse expenses for all 18 schools, including missing amounts |
 
 Each row represents a spending category or total for a school, fiscal year and source.
 
@@ -78,7 +78,7 @@ All dollar amounts are in US dollars and have not been adjusted for inflation.
 | `amount_usd` | The reported amount in US dollars |
 | `share_pct` | The percentage of department expenses when available |
 | `source` | Where I collected the data from |
-| `source_url` | A link to the original source |
+| `source_url` | A link to the source |
 | `period_start` | The beginning of the reporting period, when available |
 | `period_end` | The end of the reporting period, when available |
 | `analysis_subset` | Which of my four comparisons the record belongs to |
@@ -89,6 +89,18 @@ All dollar amounts are in US dollars and have not been adjusted for inflation.
 | `financial_relationship` | The type of financial relationship represented by the expense |
 | `interpretation` | My explanation of what the spending category represents |
 | `interpretive_limit` | What I wasn't able to determine from the reported amount |
+
+## My Audit Data
+
+I created two other CSV files while checking my spending dataset.
+
+In [source_checks.csv](source_checks.csv), I kept the amounts and percentages I found in the Knight-Newhouse tables and charts. This file contains 86 records, including 50 public table checks and 36 football coaching compensation checks.
+
+I used `record_id` to match each check with a row in my spending dataset. The `check_type` column shows which type of source I checked, and the `result` column shows whether the figures matched. I also kept the source links so someone else could go back and check the numbers.
+
+In [report_lines.csv](report_lines.csv), I recorded 22 individual expense lines and totals from the financial reports and saved secondary sources I used. I included the school, fiscal year, report line, expense description, dollar amount and source. I also included the PDF page number when available.
+
+The `scope` column is important because some expenses are reported for football specifically, while others are reported for the entire athletic department or without specifying a sport. I kept these separate so I wouldn't count the same expenses twice.
 
 ## Decisions I Made With My Data
 
@@ -123,19 +135,17 @@ More information about these comparisons is in my [Milestone 2 documentation](mi
 
 ## How My Dataset and Audit Connect
 
-When I first created my dataset, I mainly wanted to compare how much different Big Ten schools spent on athletics. As I started checking the numbers, I realized I wanted to better understand what was included in each spending category.
+My spending dataset shows how much schools reported spending, while my audit helped me understand what was included in those amounts.
 
-My athletic_spending.csv contains the spending figures I collected, while my source_checks.csv and report_lines.csv contain the data I used to check those figures and understand where they came from.
+For example, my dataset showed how much Illinois spent on facilities, debt service and equipment in 2024. After going through the individual lines in the NCAA report, I found how much of the total went toward overhead, debt payments and equipment. I wouldn't have known this from looking at my original dataset alone.
 
-For example, my original dataset showed how much Illinois spent on facilities, debt service and equipment. By going through the individual lines in the NCAA report during my audit, I was able to see how much of the total went toward overhead, debt payments and equipment.
-
-Both parts of my project helped me answer the same question about where the money goes and how much information gets left out of the reported spending totals.
+This helped me better understand where the money was going and what information was missing from the spending totals.
 
 ## What I Found
 
 One of the most interesting things I found was how much information gets left out when expenses are grouped into larger categories.
 
-For example, Illinois reported almost $48 million in facilities, debt service and equipment in 2024. When I first saw this number, I thought most of the money went toward improving athletic facilities. After looking at the original report, I found that around $24.6 million went toward overhead and administration.
+Illinois reported almost $48 million in facilities, debt service and equipment in 2024. When I first saw this number, I thought most of the money went toward improving athletic facilities. After looking at the original report, I found that around $24.6 million went toward overhead and administration.
 
 ![Illinois and Purdue facilities spending comparison](images/facilities.png)
 
@@ -163,6 +173,7 @@ There were a few things I wasn't able to fully figure out during this project.
 - I didn't adjust the spending amounts for inflation.
 - I wasn't able to explain the entire difference between Illinois's 2025 EADA and Knight-Newhouse expenses.
 - The spending totals don't tell me exactly how much individual athletes, coaches or companies received.
+- The reporting periods aren't necessarily the same for every school, even when the fiscal year is the same.
 
 I kept these limitations in mind when making comparisons and tried not to make claims beyond what my data showed.
 
@@ -174,7 +185,7 @@ To run my Python script, open a terminal in the folder and enter:
 
     python3 check_dataset.py
 
-This checks the CSV files and updates `validation_output.txt`.
+This checks the CSV files and updates `validation_output.txt`. The script only uses Python's standard library, so no additional packages are needed.
 
 To run my notebook, open `spending_analysis.ipynb` in Jupyter Notebook or VS Code and run the cells in order using Python 3.
 
@@ -182,7 +193,7 @@ The notebook uses Matplotlib for the visualization. If you don't already have Ma
 
     python3 -m pip install matplotlib
 
-The notebook also has an optional check using saved source files from our group's Brayden folder. If those files aren't available, the notebook skips that check.
+The notebook also has an optional check using saved source files from our group's [Brayden folder](../Brayden/source_cache/). If those files aren't available, the notebook skips that check.
 
 If you want to view the formatted version of my essay and have Quarto installed, run:
 
@@ -194,7 +205,7 @@ Our [group license](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-
 
 If someone wants to use my dataset, they should give credit to the original authors, follow the applicable license requirements and explain any changes they make. The original financial reports and third-party data still have their own terms of use.
 
-I would also recommend going through the source links and the `analysis_subset` column before making any new comparisons. Some of the expenses overlap, and the reporting categories change between years.
+I would also recommend going through the source links and the `analysis_subset` column before making any new comparisons. Some of the expenses overlap, and the reporting categories change between years. Missing amounts should also be kept separate from reported amounts of zero.
 
 ### Suggested Citation
 
