@@ -1,5 +1,7 @@
-# IS 310 Group B3 Presentation Slides
+# IS 310 Group B3: Group Principles
 
-This folder contains images of the eight slides Group B3 presented in class on December 8, 2026. Our presentation, *The Business of College Sports*, explains how we developed our group principles for working with college sports financial records. The slides cover how to compare reported figures, follow where money comes from and where it goes, and explain what the available data leaves out.
+This folder contains the slides from our final presentation, *The Business of College Sports*, which we presented in class on December 8, 2026.
 
-View the images in order from Slide 1 through Slide 8 to follow the presentation.
+Our presentation covers the four group principles we came up with based on our individual research, data audits and group discussions throughout the semester. We are using this presentation as our submission for the group principles portion of Milestone 4.
+
+The slides are uploaded as individual images and should be viewed in order from Slide 1 to Slide 8.
