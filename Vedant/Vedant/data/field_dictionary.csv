@@ -1,0 +1,34 @@
+field,source,source_label,what_it_measures,kind,missing_value_rule,notes
+overall_pick,Wikipedia 2025 NFL draft,Pick (draft table),Overall draft position,identifier,never blank,Used as the join key across all sources
+round,Wikipedia 2025 NFL draft,Round,Draft round,identifier,never blank,
+player,Wikipedia 2025 NFL draft,Player,Player name as the draft table wrote it,identifier,never blank,"Sources spell some names differently, see spotrac_name and otc_name"
+position,Wikipedia 2025 NFL draft,Position,Position at the draft,identifier,never blank,
+college,Wikipedia 2025 NFL draft,College,College of the 2024 to 25 season,identifier,never blank,
+team_spotrac,Spotrac,Team shown on the player page,Current team on the retrieval date,context,blank if Spotrac shows none (2 players),Teams change by trade and release
+on3_profile_url,On3,NIL profile page,Where the On3 values were read,provenance,never blank,
+on3_status,On3,"nilStatus in the page data (Final, Normal, Private, Pending)",On3's status label for the valuation,label as given,never blank,"On3's methodology page does not define these labels, so they are reported unchanged"
+on3_profile_valuation_usd,On3,valuation in the page data (NIL valuation),On3's estimate of market value at the time it last updated,estimate,blank when the profile shows none (12 players),"Algorithm based until July 1, 2026 per On3. Not a payment and not a contract"
+on3_draft_page_valuation_usd,On3,nilValue on the 2025 NFL draft page,On3's value for the same player on its draft page,estimate,blank when the page shows none or was not collected,See on3_draft_page_status. Collected for picks 1 to 32 only
+on3_draft_page_status,This project,Not a source field,"Whether the draft page showed a value, no value, or was not collected",derived label,never blank,Keeps 'not collected' separate from 'page showed nothing'
+on3_valuation_last_updated,On3,lastUpdated in the page data (a timestamp),Date On3 last changed the valuation,date,blank when On3 gives none (2 players),Converted from a Unix timestamp to a UTC date
+on3_followers,On3,followers in the page data,Follower count On3 holds for the athlete,as shown,blank when absent,
+on3_nil100_rank,On3,NIL 100 rank,Rank on On3's NIL 100 list at the time of update,as shown,blank when not ranked,"Blank means not shown, not rank zero"
+spotrac_name,Spotrac,Player name on the player page,Name as Spotrac writes it,identifier,never blank,
+spotrac_url,Spotrac,Player page,Where the Spotrac values were read,provenance,never blank,
+spotrac_contract_total_usd,Spotrac,"Base Cash Value (also the headline total, for example '4-years, $10,720,408')",Total value of the rookie contract,contract term,never blank,Spotrac's own label for this total is 'Base Cash Value'
+spotrac_signing_bonus_usd,Spotrac,Signing Bonus,Signing bonus in the contract,contract term,never blank,
+spotrac_full_guarantee_usd,Spotrac,Full Guarantee,Amount Spotrac lists as fully guaranteed,contract term,never blank,"Spotrac also shows 'Total Guarantee', which equals this for the players I checked but is not stored here"
+spotrac_career_earnings_usd,Spotrac,"Career Earnings (header), shown as 2 Year Cash in the contract panel",Spotrac's earnings figure,"payment or schedule, unclear",never blank,"Higher than Over the Cap's cash earned to date for all 50 players, so the two are not the same measure"
+otc_name,Over the Cap,Player name on the player page,Name as Over the Cap writes it,identifier,never blank,
+otc_url,Over the Cap,Player page,Where the Over the Cap values were read,provenance,never blank,
+otc_contract_total_usd,Over the Cap,"Contract History, Drafted row, Total",Total value of the rookie contract,contract term,never blank,
+otc_prorated_bonus_sum_usd,Over the Cap,"Prorated Signing Bonus column, summed over contract years",Signing bonus spread over the contract years,derived from contract table,never blank,"Over the Cap's page does not give one signing bonus figure, so this is my sum of its yearly rows"
+otc_fully_guaranteed_usd,Over the Cap,"Contract History, Drafted row, Guaranteed (fully guaranteed)",Amount Over the Cap lists as fully guaranteed,contract term,never blank,
+otc_cash_earned_to_date_usd,Over the Cap,"Contract History, Drafted row, Earned",Cash paid so far as of the retrieval date,payment,never blank,Grows during the season
+on3_retrieved,This project,Not a source field,Date the On3 pages were read,provenance,never blank,
+spotrac_retrieved,This project,Not a source field,Date the Spotrac pages were read,provenance,never blank,
+otc_retrieved,This project,Not a source field,Date the Over the Cap pages were read,provenance,never blank,
+diff_contract_total_usd,This project,Not a source field,Spotrac total minus Over the Cap total,derived,never blank,Positive means Spotrac is higher
+diff_signing_bonus_usd,This project,Not a source field,Spotrac signing bonus minus Over the Cap prorated sum,derived,never blank,
+diff_guarantee_usd,This project,Not a source field,Spotrac full guarantee minus Over the Cap fully guaranteed,derived,never blank,
+audit_flags,This project,Not a source field,Flags set by the build script when a row needs a closer look,derived,blank when no flag,"Tolerance for 'differs' is $100, my own choice"

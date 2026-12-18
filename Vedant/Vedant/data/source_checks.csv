@@ -1,0 +1,183 @@
+overall_pick,player,field,source_a,value_a,source_b,value_b,difference_a_minus_b,status
+1,Cam Ward,contract_total_usd,spotrac,48839618,overthecap,48839604,14,match within rounding
+1,Cam Ward,signing_bonus_usd,spotrac,32159720,overthecap,32159712,8,match within rounding
+1,Cam Ward,guarantee_usd,spotrac,48839618,overthecap,48839604,14,match within rounding
+1,Cam Ward,on3_valuation_usd,on3_profile,2003029,on3_draft_page,2003029,0,match within rounding
+2,Travis Hunter,contract_total_usd,spotrac,46649126,overthecap,46649112,14,match within rounding
+2,Travis Hunter,signing_bonus_usd,spotrac,30566636,overthecap,30566628,8,match within rounding
+2,Travis Hunter,guarantee_usd,spotrac,46649126,overthecap,46649112,14,match within rounding
+2,Travis Hunter,on3_valuation_usd,on3_profile,5687036,on3_draft_page,5687036,0,match within rounding
+3,Abdul Carter,contract_total_usd,spotrac,45255180,overthecap,45255180,0,match within rounding
+3,Abdul Carter,signing_bonus_usd,spotrac,29552848,overthecap,29552856,-8,match within rounding
+3,Abdul Carter,guarantee_usd,spotrac,45255180,overthecap,45255180,0,match within rounding
+3,Abdul Carter,on3_valuation_usd,on3_profile,1165940,on3_draft_page,1165940,0,match within rounding
+4,Will Campbell,contract_total_usd,spotrac,43662103,overthecap,43662098,5,match within rounding
+4,Will Campbell,signing_bonus_usd,spotrac,28394256,overthecap,28394252,4,match within rounding
+4,Will Campbell,guarantee_usd,spotrac,43662103,overthecap,43662098,5,match within rounding
+4,Will Campbell,on3_valuation_usd,on3_profile,1008883,on3_draft_page,1008883,0,match within rounding
+5,Mason Graham,contract_total_usd,spotrac,40874192,overthecap,40874192,0,match within rounding
+5,Mason Graham,signing_bonus_usd,spotrac,26366684,overthecap,26366684,0,match within rounding
+5,Mason Graham,guarantee_usd,spotrac,40874192,overthecap,40874192,0,match within rounding
+5,Mason Graham,on3_valuation_usd,on3_profile,1097835,on3_draft_page,1097835,0,match within rounding
+6,Ashton Jeanty,contract_total_usd,spotrac,35895812,overthecap,35895812,0,match within rounding
+6,Ashton Jeanty,signing_bonus_usd,spotrac,22746044,overthecap,22746044,0,match within rounding
+6,Ashton Jeanty,guarantee_usd,spotrac,35895812,overthecap,35895812,0,match within rounding
+6,Ashton Jeanty,on3_valuation_usd,on3_profile,1569676,on3_draft_page,1569676,0,match within rounding
+7,Armand Membou,contract_total_usd,spotrac,31913104,overthecap,31913104,0,match within rounding
+7,Armand Membou,signing_bonus_usd,spotrac,19849528,overthecap,19849528,0,match within rounding
+7,Armand Membou,guarantee_usd,spotrac,31913104,overthecap,31913104,0,match within rounding
+7,Armand Membou,on3_valuation_usd,on3_profile,1111259,on3_draft_page,1111259,0,match within rounding
+8,Tetairoa McMillan,contract_total_usd,spotrac,27930390,overthecap,27930390,0,match within rounding
+8,Tetairoa McMillan,signing_bonus_usd,spotrac,16953012,overthecap,16953012,0,match within rounding
+8,Tetairoa McMillan,guarantee_usd,spotrac,27930390,overthecap,27930390,0,match within rounding
+8,Tetairoa McMillan,on3_valuation_usd,on3_profile,1148090,on3_draft_page,1148090,0,match within rounding
+9,Kelvin Banks Jr.,contract_total_usd,spotrac,27731246,overthecap,27731246,0,match within rounding
+9,Kelvin Banks Jr.,signing_bonus_usd,spotrac,16808180,overthecap,16808180,0,match within rounding
+9,Kelvin Banks Jr.,guarantee_usd,spotrac,27731246,overthecap,27731246,0,match within rounding
+9,Kelvin Banks Jr.,on3_valuation_usd,on3_profile,1237457,on3_draft_page,1237457,0,match within rounding
+10,Colston Loveland,contract_total_usd,spotrac,26636008,overthecap,26636008,0,match within rounding
+10,Colston Loveland,signing_bonus_usd,spotrac,16011640,overthecap,16011640,0,match within rounding
+10,Colston Loveland,guarantee_usd,spotrac,26636008,overthecap,26636008,0,match within rounding
+10,Colston Loveland,on3_valuation_usd,on3_profile,789440,on3_draft_page,789440,0,match within rounding
+11,Mykel Williams,contract_total_usd,spotrac,24943354,overthecap,24943354,0,match within rounding
+11,Mykel Williams,signing_bonus_usd,spotrac,14780620,overthecap,14046502,734118,differs
+11,Mykel Williams,guarantee_usd,spotrac,24943354,overthecap,24943354,0,match within rounding
+11,Mykel Williams,on3_valuation_usd,on3_profile,1024793,on3_draft_page,1024793,0,match within rounding
+12,Tyler Booker,contract_total_usd,spotrac,22553718,overthecap,22553718,0,match within rounding
+12,Tyler Booker,signing_bonus_usd,spotrac,13042704,overthecap,12898851,143853,differs
+12,Tyler Booker,guarantee_usd,spotrac,22553718,overthecap,22553718,0,match within rounding
+12,Tyler Booker,on3_valuation_usd,on3_profile,725950,on3_draft_page,725950,0,match within rounding
+13,Kenneth Grant,contract_total_usd,spotrac,21956312,overthecap,21956312,0,match within rounding
+13,Kenneth Grant,signing_bonus_usd,spotrac,12608228,overthecap,12608228,0,match within rounding
+13,Kenneth Grant,guarantee_usd,spotrac,21956312,overthecap,21956312,0,match within rounding
+13,Kenneth Grant,on3_valuation_usd,on3_profile,991716,on3_draft_page,991716,0,match within rounding
+14,Tyler Warren,contract_total_usd,spotrac,20960650,overthecap,20960650,0,match within rounding
+14,Tyler Warren,signing_bonus_usd,spotrac,11884108,overthecap,11884108,0,match within rounding
+14,Tyler Warren,guarantee_usd,spotrac,20960650,overthecap,20960650,0,match within rounding
+14,Tyler Warren,on3_valuation_usd,on3_profile,,on3_draft_page,179293,,"profile missing, draft page has value"
+15,Jalon Walker,contract_total_usd,spotrac,20562370,overthecap,20562370,0,match within rounding
+15,Jalon Walker,signing_bonus_usd,spotrac,11594452,overthecap,11594452,0,match within rounding
+15,Jalon Walker,guarantee_usd,spotrac,20562370,overthecap,20562370,0,match within rounding
+15,Jalon Walker,on3_valuation_usd,on3_profile,637606,on3_draft_page,637606,0,match within rounding
+16,Walter Nolen,contract_total_usd,spotrac,19367550,overthecap,19367550,0,match within rounding
+16,Walter Nolen,signing_bonus_usd,spotrac,10725492,overthecap,10725492,0,match within rounding
+16,Walter Nolen,guarantee_usd,spotrac,19367550,overthecap,19367550,0,match within rounding
+16,Walter Nolen,on3_valuation_usd,on3_profile,1140186,on3_draft_page,1140186,0,match within rounding
+17,Shemar Stewart,contract_total_usd,spotrac,18969276,overthecap,18969276,0,match within rounding
+17,Shemar Stewart,signing_bonus_usd,spotrac,10435836,overthecap,10435836,0,match within rounding
+17,Shemar Stewart,guarantee_usd,spotrac,18969276,overthecap,18969276,0,match within rounding
+17,Shemar Stewart,on3_valuation_usd,on3_profile,,on3_draft_page,27464,,"profile missing, draft page has value"
+18,Grey Zabel,contract_total_usd,spotrac,18471460,overthecap,18471460,0,match within rounding
+18,Grey Zabel,signing_bonus_usd,spotrac,10073788,overthecap,10073788,0,match within rounding
+18,Grey Zabel,guarantee_usd,spotrac,18471460,overthecap,18471460,0,match within rounding
+18,Grey Zabel,on3_valuation_usd,on3_profile,,on3_draft_page,,,both missing
+19,Emeka Egbuka,contract_total_usd,spotrac,18172730,overthecap,18172730,0,match within rounding
+19,Emeka Egbuka,signing_bonus_usd,spotrac,9856532,overthecap,9856532,0,match within rounding
+19,Emeka Egbuka,guarantee_usd,spotrac,18172730,overthecap,18172730,0,match within rounding
+19,Emeka Egbuka,on3_valuation_usd,on3_profile,1130895,on3_draft_page,1130895,0,match within rounding
+20,Jahdae Barron,contract_total_usd,spotrac,18073176,overthecap,18073176,0,match within rounding
+20,Jahdae Barron,signing_bonus_usd,spotrac,9784128,overthecap,9784128,0,match within rounding
+20,Jahdae Barron,guarantee_usd,spotrac,18073176,overthecap,18073176,0,match within rounding
+20,Jahdae Barron,on3_valuation_usd,on3_profile,266671,on3_draft_page,266671,0,match within rounding
+21,Derrick Harmon,contract_total_usd,spotrac,17973604,overthecap,17973604,0,match within rounding
+21,Derrick Harmon,signing_bonus_usd,spotrac,9711712,overthecap,9711712,0,match within rounding
+21,Derrick Harmon,guarantee_usd,spotrac,17973604,overthecap,17973604,0,match within rounding
+21,Derrick Harmon,on3_valuation_usd,on3_profile,1016990,on3_draft_page,1016990,0,match within rounding
+22,Omarion Hampton,contract_total_usd,spotrac,17774464,overthecap,17774464,0,match within rounding
+22,Omarion Hampton,signing_bonus_usd,spotrac,9566884,overthecap,9566884,0,match within rounding
+22,Omarion Hampton,guarantee_usd,spotrac,17774464,overthecap,17774464,0,match within rounding
+22,Omarion Hampton,on3_valuation_usd,on3_profile,1010101,on3_draft_page,1010101,0,match within rounding
+23,Matthew Golden,contract_total_usd,spotrac,17575338,overthecap,17575338,0,match within rounding
+23,Matthew Golden,signing_bonus_usd,spotrac,9422064,overthecap,9422064,0,match within rounding
+23,Matthew Golden,guarantee_usd,spotrac,17575338,overthecap,17575338,0,match within rounding
+23,Matthew Golden,on3_valuation_usd,on3_profile,624240,on3_draft_page,624240,0,match within rounding
+24,Donovan Jackson,contract_total_usd,spotrac,17177054,overthecap,17177054,0,match within rounding
+24,Donovan Jackson,signing_bonus_usd,spotrac,9132404,overthecap,9132404,0,match within rounding
+24,Donovan Jackson,guarantee_usd,spotrac,17177054,overthecap,17177054,0,match within rounding
+24,Donovan Jackson,on3_valuation_usd,on3_profile,,on3_draft_page,243115,,"profile missing, draft page has value"
+25,Jaxson Dart,contract_total_usd,spotrac,16977927,overthecap,16977942,-15,match within rounding
+25,Jaxson Dart,signing_bonus_usd,spotrac,8987584,overthecap,8987592,-8,match within rounding
+25,Jaxson Dart,guarantee_usd,spotrac,16977927,overthecap,16977942,-15,match within rounding
+25,Jaxson Dart,on3_valuation_usd,on3_profile,1792525,on3_draft_page,1792525,0,match within rounding
+26,James Pearce Jr.,contract_total_usd,spotrac,16778784,overthecap,16778874,-90,match within rounding
+26,James Pearce Jr.,signing_bonus_usd,spotrac,8842752,overthecap,8842752,0,match within rounding
+26,James Pearce Jr.,guarantee_usd,spotrac,16778784,overthecap,16778874,-90,match within rounding
+26,James Pearce Jr.,on3_valuation_usd,on3_profile,1256110,on3_draft_page,1256110,0,match within rounding
+27,Malaki Starks,contract_total_usd,spotrac,16579658,overthecap,16579658,0,match within rounding
+27,Malaki Starks,signing_bonus_usd,spotrac,8697932,overthecap,8697932,0,match within rounding
+27,Malaki Starks,guarantee_usd,spotrac,16579658,overthecap,16579658,0,match within rounding
+27,Malaki Starks,on3_valuation_usd,on3_profile,642087,on3_draft_page,642087,0,match within rounding
+28,Tyleik Williams,contract_total_usd,spotrac,16480090,overthecap,16480090,0,match within rounding
+28,Tyleik Williams,signing_bonus_usd,spotrac,8625520,overthecap,8625520,0,match within rounding
+28,Tyleik Williams,guarantee_usd,spotrac,16480090,overthecap,16480090,0,match within rounding
+28,Tyleik Williams,on3_valuation_usd,on3_profile,,on3_draft_page,246403,,"profile missing, draft page has value"
+29,Josh Conerly Jr.,contract_total_usd,spotrac,15681094,overthecap,15681094,0,match within rounding
+29,Josh Conerly Jr.,signing_bonus_usd,spotrac,8044432,overthecap,8044432,0,match within rounding
+29,Josh Conerly Jr.,guarantee_usd,spotrac,15681094,overthecap,15681094,0,match within rounding
+29,Josh Conerly Jr.,on3_valuation_usd,on3_profile,1017617,on3_draft_page,1017617,0,match within rounding
+30,Maxwell Hairston,contract_total_usd,spotrac,15257982,overthecap,15257982,0,match within rounding
+30,Maxwell Hairston,signing_bonus_usd,spotrac,7736712,overthecap,7736712,0,match within rounding
+30,Maxwell Hairston,guarantee_usd,spotrac,15257982,overthecap,15257982,0,match within rounding
+30,Maxwell Hairston,on3_valuation_usd,on3_profile,452904,on3_draft_page,452904,0,match within rounding
+31,Jihaad Campbell,contract_total_usd,spotrac,14903574,overthecap,14903574,0,match within rounding
+31,Jihaad Campbell,signing_bonus_usd,spotrac,7478964,overthecap,7478964,0,match within rounding
+31,Jihaad Campbell,guarantee_usd,spotrac,14903574,overthecap,14903574,0,match within rounding
+31,Jihaad Campbell,on3_valuation_usd,on3_profile,712107,on3_draft_page,712107,0,match within rounding
+32,Josh Simmons,contract_total_usd,spotrac,14675356,overthecap,14675356,0,match within rounding
+32,Josh Simmons,signing_bonus_usd,spotrac,7312984,overthecap,7312984,0,match within rounding
+32,Josh Simmons,guarantee_usd,spotrac,14675356,overthecap,14675356,0,match within rounding
+32,Josh Simmons,on3_valuation_usd,on3_profile,1164125,on3_draft_page,1164125,0,match within rounding
+33,Carson Schwesinger,contract_total_usd,spotrac,11800400,overthecap,11800400,0,match within rounding
+33,Carson Schwesinger,signing_bonus_usd,spotrac,5222108,overthecap,5222108,0,match within rounding
+33,Carson Schwesinger,guarantee_usd,spotrac,11800400,overthecap,11800400,0,match within rounding
+34,Jayden Higgins,contract_total_usd,spotrac,11700824,overthecap,11700824,0,match within rounding
+34,Jayden Higgins,signing_bonus_usd,spotrac,5149688,overthecap,5149688,0,match within rounding
+34,Jayden Higgins,guarantee_usd,spotrac,11700824,overthecap,11700824,0,match within rounding
+35,Nick Emmanwori,contract_total_usd,spotrac,11601260,overthecap,11601260,0,match within rounding
+35,Nick Emmanwori,signing_bonus_usd,spotrac,5077280,overthecap,5077280,0,match within rounding
+35,Nick Emmanwori,guarantee_usd,spotrac,11601260,overthecap,11601260,0,match within rounding
+36,Quinshon Judkins,contract_total_usd,spotrac,11402136,overthecap,11402116,20,match within rounding
+36,Quinshon Judkins,signing_bonus_usd,spotrac,4932460,overthecap,4932448,12,match within rounding
+36,Quinshon Judkins,guarantee_usd,spotrac,11402136,overthecap,11402116,20,match within rounding
+37,Jonah Savaiinaea,contract_total_usd,spotrac,11322475,overthecap,11322472,3,match within rounding
+37,Jonah Savaiinaea,signing_bonus_usd,spotrac,4874528,overthecap,4874524,4,match within rounding
+37,Jonah Savaiinaea,guarantee_usd,spotrac,11322475,overthecap,11322472,3,match within rounding
+38,TreVeyon Henderson,contract_total_usd,spotrac,11143234,overthecap,11143260,-26,match within rounding
+38,TreVeyon Henderson,signing_bonus_usd,spotrac,4744168,overthecap,4744188,-20,match within rounding
+38,TreVeyon Henderson,guarantee_usd,spotrac,11143234,overthecap,11143260,-26,match within rounding
+39,Luther Burden III,contract_total_usd,spotrac,10964030,overthecap,10964034,-4,match within rounding
+39,Luther Burden III,signing_bonus_usd,spotrac,4613840,overthecap,4613844,-4,match within rounding
+39,Luther Burden III,guarantee_usd,spotrac,10964030,overthecap,10964034,-4,match within rounding
+40,Tyler Shough,contract_total_usd,spotrac,10804721,overthecap,10804728,-7,match within rounding
+40,Tyler Shough,signing_bonus_usd,spotrac,4497976,overthecap,4497984,-8,match within rounding
+40,Tyler Shough,guarantee_usd,spotrac,10804721,overthecap,10804728,-7,match within rounding
+41,T. J. Sanders,contract_total_usd,spotrac,10720408,overthecap,10645408,75000,differs
+41,T. J. Sanders,signing_bonus_usd,spotrac,4382116,overthecap,4382116,0,match within rounding
+41,T. J. Sanders,guarantee_usd,spotrac,10072496,overthecap,10072496,0,match within rounding
+42,Mason Taylor,contract_total_usd,spotrac,10466187,overthecap,10466192,-5,match within rounding
+42,Mason Taylor,signing_bonus_usd,spotrac,4251772,overthecap,4251800,-28,match within rounding
+42,Mason Taylor,guarantee_usd,spotrac,9600000,overthecap,9559309,40691,differs
+43,Alfred Collins,contract_total_usd,spotrac,10306886,overthecap,10306904,-18,match within rounding
+43,Alfred Collins,signing_bonus_usd,spotrac,4135916,overthecap,4135928,-12,match within rounding
+43,Alfred Collins,guarantee_usd,spotrac,8330859,overthecap,9071886,-741027,differs
+44,Donovan Ezeiruaku,contract_total_usd,spotrac,10155086,overthecap,10155090,-4,match within rounding
+44,Donovan Ezeiruaku,signing_bonus_usd,spotrac,4025516,overthecap,4025520,-4,match within rounding
+44,Donovan Ezeiruaku,guarantee_usd,spotrac,8775719,overthecap,8775723,-4,match within rounding
+45,JT Tuimoloau,contract_total_usd,spotrac,9942466,overthecap,9942464,2,match within rounding
+45,JT Tuimoloau,signing_bonus_usd,spotrac,3870888,overthecap,3870884,4,match within rounding
+45,JT Tuimoloau,guarantee_usd,spotrac,8751358,overthecap,8405411,345947,differs
+46,Terrance Ferguson,contract_total_usd,spotrac,9713466,overthecap,9713466,0,match within rounding
+46,Terrance Ferguson,signing_bonus_usd,spotrac,3704332,overthecap,3704340,-8,match within rounding
+46,Terrance Ferguson,guarantee_usd,spotrac,8046753,overthecap,8046753,0,match within rounding
+47,Will Johnson,contract_total_usd,spotrac,9410768,overthecap,9410768,0,match within rounding
+47,Will Johnson,signing_bonus_usd,spotrac,3484196,overthecap,3484196,0,match within rounding
+47,Will Johnson,guarantee_usd,spotrac,7660119,overthecap,8046753,-386634,differs
+48,Aireontae Ersery,contract_total_usd,spotrac,9211638,overthecap,9211646,-8,match within rounding
+48,Aireontae Ersery,signing_bonus_usd,spotrac,3339372,overthecap,3339380,-8,match within rounding
+48,Aireontae Ersery,guarantee_usd,spotrac,7369310,overthecap,7369317,-7,match within rounding
+49,Demetrius Knight,contract_total_usd,spotrac,9012482,overthecap,9012498,-16,match within rounding
+49,Demetrius Knight,signing_bonus_usd,spotrac,3194536,overthecap,3194544,-8,match within rounding
+49,Demetrius Knight,guarantee_usd,spotrac,7114208,overthecap,7114211,-3,match within rounding
+50,Elijah Arroyo,contract_total_usd,spotrac,8813367,overthecap,8813372,-5,match within rounding
+50,Elijah Arroyo,signing_bonus_usd,spotrac,3049720,overthecap,3049724,-4,match within rounding
+50,Elijah Arroyo,guarantee_usd,spotrac,6872000,overthecap,6872548,-548,differs

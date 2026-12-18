@@ -1,0 +1,45 @@
+Dataset checks
+PASS  50 rows  (50 rows)
+PASS  picks run 1 to 50 with no gaps or repeats
+PASS  rounds are 1 or 2 and match pick ranges
+PASS  every row has a player, position and college
+
+Zero and blank rules
+PASS  no dollar field holds a zero (missing must stay blank)  ([])
+PASS  no negative dollar amounts in source fields  ([])
+INFO  On3 profile valuation is blank for 12 players: 14, 17, 18, 24, 28, 33, 34, 35, 40, 44, 48, 49
+PASS  contract fields are never blank
+
+Round trip against raw cache
+PASS  every CSV value equals the raw cached value  ([])
+
+Difference columns recomputed
+PASS  difference columns equal Spotrac minus Over the Cap  ([])
+
+Identity checks across sources
+PASS  Over the Cap draft position matches overall pick for all 50
+PASS  On3 profile slug matches the player name for all 50  ([])
+PASS  On3 status values are all in the known set  ({'Normal', 'Final', 'Pending', 'Private'})
+INFO  On3 status counts: {'Final': 1, 'Normal': 3, 'Private': 44, 'Pending': 2}
+
+Dates
+PASS  every On3 last updated date is before the draft start  (latest 2025-02-13)
+PASS  retrieval dates are 2026-12-11
+
+Field dictionary
+PASS  field dictionary covers every dataset column exactly  (set())
+
+Source checks file
+PASS  182 source check rows  (182)
+PASS  source check statuses are all labeled
+INFO  contract_total_usd: differs = 1
+INFO  contract_total_usd: match within rounding = 49
+INFO  guarantee_usd: differs = 5
+INFO  guarantee_usd: match within rounding = 45
+INFO  on3_valuation_usd: both missing = 1
+INFO  on3_valuation_usd: match within rounding = 27
+INFO  on3_valuation_usd: profile missing, draft page has value = 4
+INFO  signing_bonus_usd: differs = 2
+INFO  signing_bonus_usd: match within rounding = 48
+
+All checks passed.
