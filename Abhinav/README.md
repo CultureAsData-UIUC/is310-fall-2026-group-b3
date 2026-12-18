@@ -1,67 +1,213 @@
-# Big Ten athletic spending
+# Big Ten Athletic Spending
 
-Abhinav Penaganti | IS 310, Group B3 | December 18, 2026
+Abhinav Penaganti | IS 310 | Group B3
 
-[Read the data essay](data-essay.qmd) · [Open the spending data](athletic_spending.csv) · [Follow the calculations](spending_analysis.ipynb)
+## About My Project
 
-I wanted to know where athletic departments spend their money. I compared figures from Knight-Newhouse with university financial reports and the federal Equity in Athletics Disclosure Act (EADA) database. I started with a puzzling result. One table showed a 100% drop in Purdue football spending, even though another page showed almost no change.
+For our group project on the business of college sports, I decided to look at athletic spending across the Big Ten. I've always been interested in college sports, and I wanted to better understand how much these schools spend and where all the money goes. Since I go to Illinois, I was especially interested in comparing our spending with other Big Ten schools.
 
-## Files
+At first, I thought I would mainly be comparing how much each school spent. As I started going through the financial reports, I realized I also needed to understand what was included in each spending category and how the schools reported their expenses.
 
-| File | What you'll find |
-|---|---|
-| [athletic_spending.csv](athletic_spending.csv) | The 122 spending records, the original labels and links, and my notes about each category. |
-| [source_checks.csv](source_checks.csv) | Comparisons for 50 table entries and 36 coaching figures, linked by `record_id`. One of the 50 compares a blank with an unavailable entry. |
-| [report_lines.csv](report_lines.csv) | The 22 line items and totals behind the essay, with the school, year, scope, source and page where available. |
-| [spending_analysis.ipynb](spending_analysis.ipynb) | Year-to-year comparisons, report arithmetic, missing amounts and the [facilities chart](images/facilities.png). |
-| [check_dataset.py](check_dataset.py) | Checks the three CSVs and writes [validation_output.txt](validation_output.txt). |
-| [milestone2.md](milestone2.md) | Earlier decisions, sources, detailed category definitions and the Purdue comparison. |
-| [instructor_feedback_milestone2.md](instructor_feedback_milestone2.md) | Original instructor feedback on the earlier sample. |
-| [ai-use-log.md](ai-use-log.md) | How I used ChatGPT and which checks support the results. |
+## Project Files
 
-## How to run the project
+- [Data Essay](data-essay.qmd): My final essay explaining my research, findings and what I learned throughout the project.
+- [Athletic Spending Dataset](athletic_spending.csv): My final dataset containing 122 spending records.
+- [Source Checks](source_checks.csv): The comparisons I made between my dataset and the original source figures.
+- [Report Lines](report_lines.csv): The individual financial report lines I used for some of my comparisons.
+- [Jupyter Notebook](spending_analysis.ipynb): My calculations, data analysis and visualization.
+- [Python Script](check_dataset.py): The code I used to check my dataset.
+- [Validation Results](validation_output.txt): The results from running my Python script.
+- [Milestone 2](milestone2.md): More detailed information about my sources, audit and earlier findings.
+- [Instructor Feedback](instructor_feedback_milestone2.md): Feedback I received on my dataset during Milestone 2.
+- [AI Use Log](ai-use-log.md): How I used ChatGPT throughout the project.
 
-1. Keep the files together. Open a terminal in `Abhinav` and run `python3 check_dataset.py`. This uses only Python's standard library. The script rewrites `validation_output.txt` and exits with an error if a check fails.
-2. Open `spending_analysis.ipynb` in Jupyter or VS Code. Select a Python 3 kernel and run the cells from the top. The calculations use the standard library. The last code cell uses Matplotlib to recreate the chart. If needed, install Matplotlib in the kernel's environment with `python3 -m pip install matplotlib`.
-3. The optional profile check reads six saved Knight-Newhouse pages in [the group's source folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/tree/main/Brayden/source_cache). Without the sibling folder, the notebook skips only this check. No live requests are required.
-4. For an HTML copy, run `quarto render data-essay.qmd` from this folder with Quarto installed. The essay uses the saved figure. Run the notebook again if you change the data, then check the printed results against the essay.
+## Where I Got My Data
 
-## What one row means
+Most of my data came from the [Knight-Newhouse College Athletics Database](https://knightnewhousedata.org/). The database uses financial reports submitted by universities to the NCAA and organizes the expenses into different categories.
 
-One row records one school's amount for one fiscal year, category and source. A blank amount means the source view lacked a value. A reported zero stays zero. All amounts use current US dollars for each year, without inflation adjustment.
+I also went through some of the original financial reports because I wanted to see what was included in the larger spending categories on Knight-Newhouse.
 
-| `analysis_subset` | Rows | Why these records belong together |
+Some of the main sources I used were:
+
+- [Knight-Newhouse 2024 athletic expenses](https://knightnewhousedata.org/reports/58d7a6f8)
+- [Knight-Newhouse football spending comparison](https://knightnewhousedata.org/reports/3c45c499)
+- [Knight-Newhouse methodology](https://knightnewhousedata.org/about-the-data)
+- [Illinois 2024 NCAA financial report](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf)
+- [Illinois 2025 NCAA financial report](https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf)
+- [Extra Points Library](https://library.extrapointsmb.com/view/6663)
+- [Equity in Athletics Disclosure Act (EADA) database](https://ope.ed.gov/athletics/)
+- [Our group's financial dataset](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/Brayden/big_ten_finance_final.csv)
+
+## How I Created My Dataset
+
+I started by collecting the 2024 athletic spending figures for Illinois and Purdue from Knight-Newhouse. I wanted to compare two public Big Ten schools using the same spending categories. I then collected football spending figures from 2023 and 2024 and football coaching expenses from 2020 through 2025.
+
+I organized the data into a CSV and kept the original category names, dollar amounts and source links. I gave each row its own record ID so I could match the numbers in my dataset with the numbers I was checking from the sources.
+
+I originally had 86 records in my dataset. I later added 36 records from our group's financial dataset so I could compare the 2025 athletic department expenses reported by EADA and Knight-Newhouse.
+
+Based on Professor LeBlanc's feedback, I added an `analysis_subset` column to separate the different parts of my dataset. I also updated the NCAA report line references for the coaching compensation records after going through Illinois's original financial reports.
+
+Once I had everything together, I used Python to check for duplicate records, missing amounts, differences between my dataset and the saved source figures and whether each school was part of the Big Ten during the year listed.
+
+## What's in My Dataset
+
+My final dataset has 122 records covering 18 different Big Ten schools. I separated the records into four groups because I was looking at different types of spending.
+
+| Group | Number of Records | What I Compared |
 |---|---:|---|
-| `department_categories` | 24 | The same 12 FY2024 categories for Illinois, my school, and Purdue, another public Big Ten school in the same report. |
-| `football_total` | 26 | The original table covered 13 Big Ten programs in FY2023 and FY2024. Only 12 had both amounts. |
-| `football_coaching_compensation` | 36 | Six continuing members with six years of football coaching data each, FY2020 through FY2025. |
-| `department_expense_totals_2025` | 36 | One attempted observation for each of 18 schools in each system, EADA and Knight-Newhouse. Both published totals for 16 schools. |
+| Department Categories | 24 | 12 spending categories for Illinois and Purdue in 2024 |
+| Football Spending | 26 | Football expenses for 13 schools in 2023 and 2024 |
+| Football Coaching Compensation | 36 | Coaching expenses for six schools from 2020 through 2025 |
+| 2025 Department Expenses | 36 | EADA and Knight-Newhouse expenses for all 18 schools |
 
-Choose one subset before calculating a total or change. Football coaching costs appear inside football and department expenses. The two FY2025 sources describe the same programs. Adding the four samples would count some spending more than once.
+Each row represents a spending category or total for a school, fiscal year and source.
 
-## Column guide
+I kept these groups separate because some of the expenses overlap. For example, football coaching expenses are already included in total football expenses. Adding everything in my dataset together would count some of the same money twice.
 
-| Fields | Origin and meaning |
+All dollar amounts are in US dollars and have not been adjusted for inflation.
+
+## Dataset Columns
+
+| Column | Description |
 |---|---|
-| `school`, `fiscal_year`, `category`, `amount_usd`, `share_pct` | School, reporting year, published category, whole dollars and the published percentage of department expenses where shown. A share of 28.13 means 28.13%. |
-| `source`, `source_url`, `period_start`, `period_end` | Source attribution and dates where the source gave them. A fiscal year label alone does not guarantee matching dates. |
-| `record_id`, `analysis_subset`, `value_status` | My identifier, comparison group and label for whether the source displayed an amount. Keep the identifier as text. |
-| `ncaa_report_lines` | My mapping from [Knight-Newhouse's definitions](https://knightnewhousedata.org/about-the-data) to NCAA report lines. The football coaching rows now include lines 22, 23 and 41A. Their dollar values are unchanged. |
-| `payer_actor`, `recipient_or_beneficiary`, `interpretation`, `financial_relationship`, `interpretive_limit` | My reading of who might pay or benefit and which details the total leaves out. These labels do not identify individual transactions. |
+| `record_id` | A unique ID I assigned to each record |
+| `school` | The university reporting the expenses |
+| `fiscal_year` | The fiscal year of the reported amount |
+| `category` | The spending category listed by the source |
+| `amount_usd` | The reported amount in US dollars |
+| `share_pct` | The percentage of department expenses when available |
+| `source` | Where I collected the data from |
+| `source_url` | A link to the original source |
+| `period_start` | The beginning of the reporting period, when available |
+| `period_end` | The end of the reporting period, when available |
+| `analysis_subset` | Which of my four comparisons the record belongs to |
+| `value_status` | Whether the source provided a spending amount |
+| `ncaa_report_lines` | The NCAA financial report lines associated with the category |
+| `payer_actor` | Who I think is responsible for paying the expense |
+| `recipient_or_beneficiary` | Who might receive or benefit from the money |
+| `financial_relationship` | The type of financial relationship represented by the expense |
+| `interpretation` | My explanation of what the spending category represents |
+| `interpretive_limit` | What I wasn't able to determine from the reported amount |
 
-In `source_checks.csv`, `check_type` identifies the table or chart. The two source-value columns preserve the comparison amounts and shares. `result` records the outcome and `source_url` points to the published view. The FY2025 department rows come from [Group B3's finance comparison](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/Brayden/big_ten_finance_final.csv). Match on the source URL and the total athletic expenses measure. These 36 records are separate from the 86 saved transcription checks.
+## Decisions I Made With My Data
 
-In `report_lines.csv`, use the school, year, scope and line together. School names are shortened to Illinois and Purdue. Treat the line as text to retain 35A and 41A. The football and non-program-specific overhead amounts already sit inside the department total on line 35. Keep the scopes separate. The FY2025 Illinois statement uses dashes for lines with no amount in the relevant column, recorded here as zero. The description is a short label. The evidence, PDF page and source URL identify the underlying document or saved secondary comparison.
+One of the things I wanted to understand was who was paying the money and who was receiving it. This was harder to figure out than I originally expected because most of the reports only showed spending totals.
 
-## Where the evidence stops
+For example, I listed lenders as possible recipients of debt payments, but the financial reports didn't tell me which lenders received the money. The columns where I explain the payer, recipient and financial relationship are based on my understanding of the spending categories. They aren't directly reported by the universities.
 
-- The [Purdue football profile](https://knightnewhousedata.org/fbs/big-ten/purdue-university) shows a FY2024 amount absent from the [two-year table](https://knightnewhousedata.org/reports/3c45c499). I left record ABHI-055 blank and calculated the profile comparison separately.
-- Purdue's FY2024 department line items come from the earlier secondary comparison. The [Extra Points listing](https://library.extrapointsmb.com/view/6663) requires paid access to view the report. I did not inspect the original Purdue PDF.
-- The Illinois FY2025 expense totals differ by $15,247,357. The [university statement](https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf#page=21) supports the Knight-Newhouse figure. I don't have the accounting detail to reconcile the gap.
-- The 13-school sample predates expansion. Oregon, UCLA, USC and Washington joined in August 2024, during FY2025. The saved Knight-Newhouse profiles for Northwestern and USC lack FY2025 expense figures. Both schools appear in EADA.
+I also originally wanted to include NIL estimates in my dataset, but I decided to leave them out. An athlete's estimated NIL value doesn't necessarily tell me how much money the athlete received or how much the university spent.
 
-## Reuse and citation
+Another decision I made was to leave missing amounts blank instead of entering zero. I came across this problem when looking at Purdue's football spending in 2024. The original table listed N/A and showed a 100% decrease, but Purdue's individual page showed that the school spent over $31 million. I kept the original entry blank and looked at the amount from Purdue's page separately.
 
-Under the [Group B3 license](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/LICENSE), original code uses MIT and original writing, figures and data contributions use CC BY 4.0. Credit the authors, preserve the applicable notices and describe changes. Source reports and third-party records retain their own terms.
+I also kept the EADA and Knight-Newhouse amounts separate because the two sources don't always report the same expenses in the same way.
 
-Penaganti, A. (2026, December 18). *What Big Ten spending numbers leave out* [Data essay, dataset and notebook]. IS 310, Group B3, University of Illinois Urbana-Champaign. [Project folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/tree/main/Abhinav).
+## How I Checked My Data
+
+I used Python to compare the numbers in my dataset with the figures I had saved from the sources. I also went through some of the original NCAA financial reports to better understand where the numbers came from.
+
+My checks included:
+
+- Checking for duplicate records and missing amounts.
+- Checking Big Ten membership for each school based on the fiscal year.
+- Comparing 50 records with the saved Knight-Newhouse tables.
+- Comparing all 36 football coaching compensation records with the saved source figures.
+- Adding together individual NCAA report lines and comparing them with the larger Knight-Newhouse categories.
+- Comparing the 2025 expenses reported by EADA and Knight-Newhouse.
+
+All 86 saved source comparisons matched my dataset, including the blank Purdue entry. My Python script also found no structural issues with the data.
+
+This doesn't mean every number reported by the universities is accurate. My code checks the figures I saved and doesn't independently verify every original financial report.
+
+More information about these comparisons is in my [Milestone 2 documentation](milestone2.md) and [validation results](validation_output.txt).
+
+## How My Dataset and Audit Connect
+
+When I first created my dataset, I mainly wanted to compare how much different Big Ten schools spent on athletics. As I started checking the numbers, I realized I wanted to better understand what was included in each spending category.
+
+My athletic_spending.csv contains the spending figures I collected, while my source_checks.csv and report_lines.csv contain the data I used to check those figures and understand where they came from.
+
+For example, my original dataset showed how much Illinois spent on facilities, debt service and equipment. By going through the individual lines in the NCAA report during my audit, I was able to see how much of the total went toward overhead, debt payments and equipment.
+
+Both parts of my project helped me answer the same question about where the money goes and how much information gets left out of the reported spending totals.
+
+## What I Found
+
+One of the most interesting things I found was how much information gets left out when expenses are grouped into larger categories.
+
+For example, Illinois reported almost $48 million in facilities, debt service and equipment in 2024. When I first saw this number, I thought most of the money went toward improving athletic facilities. After looking at the original report, I found that around $24.6 million went toward overhead and administration.
+
+![Illinois and Purdue facilities spending comparison](images/facilities.png)
+
+I also found a difference of over $15 million between Illinois's 2025 expenses reported by EADA and Knight-Newhouse. I was able to match the Knight-Newhouse amount with Illinois's original NCAA report, but I wasn't able to figure out exactly why the two sources reported different totals.
+
+I go into more detail about these findings in my [data essay](data-essay.qmd).
+
+## How the Readings Connected to My Project
+
+Jones (2020) looked at college athletics financial data using Benford's Law. This connected to my project because I was also using code to check financial data. My checks were much simpler, but the reading helped me understand why passing a data check doesn't necessarily mean every reported number is accurate.
+
+Lawrence, Gabriel and Tuttle (2010) discussed how athletic departments divide shared expenses between different sports. I thought about this when I found that Illinois had $23.1 million in overhead expenses without specifying which sports the money went toward.
+
+Smith, Burt and Gentile (2019) also discussed how athletic departments account for shared expenses. This helped me understand why two schools might spend similar amounts but report different expenses for individual sports depending on how they divide their costs.
+
+These readings helped me better understand why I needed to look at how the numbers were reported before comparing how much each school spent.
+
+## Limitations
+
+There were a few things I wasn't able to fully figure out during this project.
+
+- I wasn't able to access Purdue's original NCAA financial report because the document requires a subscription. I compared my data with the figures I had saved from Extra Points instead.
+- Northwestern and USC didn't have 2025 expense amounts available in the Knight-Newhouse profiles I used.
+- The Big Ten expanded in August 2024, so my earlier comparisons don't include all 18 current schools.
+- I didn't adjust the spending amounts for inflation.
+- I wasn't able to explain the entire difference between Illinois's 2025 EADA and Knight-Newhouse expenses.
+- The spending totals don't tell me exactly how much individual athletes, coaches or companies received.
+
+I kept these limitations in mind when making comparisons and tried not to make claims beyond what my data showed.
+
+## How to Run My Code
+
+Download the files in my folder and keep them together.
+
+To run my Python script, open a terminal in the folder and enter:
+
+    python3 check_dataset.py
+
+This checks the CSV files and updates `validation_output.txt`.
+
+To run my notebook, open `spending_analysis.ipynb` in Jupyter Notebook or VS Code and run the cells in order using Python 3.
+
+The notebook uses Matplotlib for the visualization. If you don't already have Matplotlib installed, run:
+
+    python3 -m pip install matplotlib
+
+The notebook also has an optional check using saved source files from our group's Brayden folder. If those files aren't available, the notebook skips that check.
+
+If you want to view the formatted version of my essay and have Quarto installed, run:
+
+    quarto render data-essay.qmd
+
+## Reusing My Data
+
+Our [group license](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/blob/main/LICENSE) covers original writing, figures and data contributions under CC BY 4.0 and original code under the MIT License.
+
+If someone wants to use my dataset, they should give credit to the original authors, follow the applicable license requirements and explain any changes they make. The original financial reports and third-party data still have their own terms of use.
+
+I would also recommend going through the source links and the `analysis_subset` column before making any new comparisons. Some of the expenses overlap, and the reporting categories change between years.
+
+### Suggested Citation
+
+Penaganti, A. (2026, December 18). *What Big Ten Spending Numbers Leave Out*. IS 310, Group B3, University of Illinois Urbana-Champaign. [Project Folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b3/tree/main/Abhinav).
+
+## Scholarly Sources
+
+Jones, W. A. (2020). A Benford analysis of National Collegiate Athletic Association Division I finance data. *Journal of Sports Economics, 21*(3), 234-255. https://doi.org/10.1177/1527002519887430
+
+Lawrence, H. J., Gabriel, E. A., & Tuttle, L. E. (2010). Using activity-based costing to create transparency and consistency in accounting for Division I intercollegiate athletics. *Journal of Intercollegiate Sport, 3*(2), 366-381. https://doi.org/10.1123/jis.3.2.366
+
+Smith, J., Burt, I., & Gentile, M. (2019). The role of activity based accounting in athletic departments: Theory, research questions, and an empirical test. *The BRC Academy Journal of Business, 9*(1), 1-32. https://doi.org/10.15239/j.brcacadjb.2019.09.01.ja01
+
+## AI Use
+
+I used ChatGPT throughout the project to help organize my data, find sources, write and test some of my Python code and revise my writing. More information about how I used ChatGPT is in my [AI use log](ai-use-log.md).
