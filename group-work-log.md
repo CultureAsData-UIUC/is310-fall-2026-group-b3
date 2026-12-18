@@ -57,4 +57,5 @@ Use this log to record meetings, decisions, and progress on the college sports f
   - **Abhinav:** Finished his spending dataset, audit, data essay and documentation. Updated the main group README and organized the group project links.
   - **Brayden:** Finished his athletic revenue dataset, audit, data essay, notebook and documentation.
   - **Chenglin:** Continued working on his final guarantee games project.
+  - **Vedant:** Completed his individual project comparing NIL valuations and NFL rookie contracts and uploaded his dataset, audit, data essay, notebook and documentation.
 - **Next steps:** Finish uploading the remaining project files and check the repository before submitting.
