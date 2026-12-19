@@ -4,151 +4,177 @@ IS 310 | Group B3 | Fall 2026
 
 ## About Our Project
 
-Our group looked at how money moves through college sports. We focused on where athletic departments get their money, what they spend it on, how smaller schools get paid to play bigger programs and how college athletes' NIL valuations compare to their NFL contracts.
+When we first started talking about ideas for our group project, we were all interested in looking at the financial side of college sports. With how much money is involved in college athletics today, we wanted to get a better understanding of where all the money comes from and where it goes.
 
-One of the main things we wanted to understand was how much information gets left out when looking at financial totals. Different sources might report similar numbers, but those numbers might represent different things.
+We each decided to focus on a different part of college sports finances. Our projects cover athletic revenue, athletic spending, payments between schools and how college athletes' NIL valuations compare to their NFL contracts.
 
-The main types of data we worked with were college athletics financial reports, existing financial databases, football game records, payments between schools, NIL valuations and NFL contract information. We mainly focused on the 2024-25 school year but also looked at other years to make comparisons.
+Going into the project, we expected most of our work to involve finding financial information and comparing numbers. As we started going through our sources, we realized how much the way schools and other organizations report financial information affects those comparisons.
+
+Throughout the semester, we worked with university financial reports, college athletics databases, football game records, news articles, NIL valuations and NFL contract information. We mainly focused on the 2024-25 school year, although some of us included other years to see how things changed over time.
 
 ## Individual Projects
 
-### Brayden - Athletic Revenue
+### Brayden Levinson - Athletic Revenue
 
-Brayden looked at how money comes into Big Ten athletic programs and how financial information is reported across different sources. He used EADA, Knight-Newhouse and ProPublica's Form 990 data to look at finances at both the school and conference levels.
+Brayden wanted to find out how much money each Big Ten school brings in through athletics. He collected financial information from EADA and Knight-Newhouse for all 18 schools during the 2024-25 school year. His final dataset includes 108 records covering six financial measures.
 
-For his audit, he compared how these sources organize and report financial information. He wanted to understand why different sources sometimes report different numbers for the same school and what information each source leaves out.
+While collecting his data, he noticed the two sources sometimes reported different totals for the same school. For his audit, he went through university financial reports to see where those differences came from. He also looked at how schools reported revenue without assigning the money to a specific sport.
 
 - [Project README](Brayden/README.md)
 - [Data Essay](Brayden/data-essay.qmd)
 - [Final Dataset](Brayden/big_ten_finance_final.csv)
-- [Audit Data](Brayden/filing_checks.csv)
+- [Revenue Audit Data](Brayden/knight_revenue_sources.csv)
+- [Financial Report Checks](Brayden/filing_checks.csv)
+- [Case Review](Brayden/case_review.md)
 - [Jupyter Notebook](Brayden/finance_analysis.ipynb)
 - [All Project Files](Brayden/)
 
-### Abhinav - Athletic Spending
+### Abhinav Penaganti - Athletic Spending
 
-Abhinav looked at where athletic department money goes after schools bring it in. His final dataset contains 122 spending records covering 18 Big Ten schools. He looked at spending categories such as coaching compensation, facilities, recruiting and scholarships.
+Abhinav was interested in how much Big Ten schools spend on athletics and where their money goes. He collected 122 spending records across 18 schools, including expenses for coaching, facilities, recruiting and scholarships. He also compared football spending and coaching expenses across different years.
 
-For his audit, he compared Knight-Newhouse data with original NCAA financial reports and EADA data. He wanted to better understand what was included in each spending category and how differences in financial reporting affect comparisons between schools.
+One of the things he noticed was how many different expenses schools grouped into a single spending category. For his audit, he went through original NCAA financial reports to see what made up some of the larger totals on Knight-Newhouse. He also compared the expenses reported by EADA and Knight-Newhouse for the 2024-25 school year.
 
 - [Project README](Abhinav/README.md)
 - [Data Essay](Abhinav/data-essay.qmd)
 - [Final Dataset](Abhinav/athletic_spending.csv)
 - [Source Checks](Abhinav/source_checks.csv)
 - [Financial Report Lines](Abhinav/report_lines.csv)
+- [Audit and Additional Documentation](Abhinav/milestone2.md)
 - [Jupyter Notebook](Abhinav/spending_analysis.ipynb)
+- [Python Script](Abhinav/check_dataset.py)
 - [All Project Files](Abhinav/)
 
-### Chenglin - Guarantee Games
+### Chenglin Chu - Guarantee Games
 
-Chenglin's project focuses on guarantee games, where one school pays another school to play them. His research looks at payments between FBS and FCS schools and how those payments relate to game results.
+Chenglin's project focuses on guarantee games, where one school pays another school to play them. He looked at games between FBS and FCS schools during the 2024 college football season and how much the visiting schools were expected to receive.
 
-For his audit, he is looking at information missing from traditional college football datasets. Most game records show the teams and final score but leave out the payments behind these matchups.
+Most college football databases include information about the teams, game dates and final scores. Finding information about the payments behind those games was more difficult. His audit looks at how much payment information was publicly available and whether the amounts reported in news articles were supported by contracts or other financial records.
 
 - [Project README](Chenglin/README.md)
 - [Dataset](Chenglin/guarantee_games.csv)
 - [All Project Files](Chenglin/)
 
-### Vedant - NIL Valuations and NFL Contracts
+### Vedant Patel - NIL Valuations and NFL Contracts
 
-Vedant looked at how college athletes' NIL valuations compare to their NFL rookie contracts. His final dataset includes the first 50 picks of the 2025 NFL Draft using data from On3, Spotrac and Over the Cap.
+Vedant wanted to see how college athletes' NIL valuations compared to the contracts they signed after entering the NFL. He collected information on the first 50 players selected in the 2025 NFL Draft using On3, Spotrac and Over the Cap.
 
-For his audit, he looked at what each source was measuring, where NIL valuations were missing and why different websites sometimes reported different contract amounts for the same player. He also looked at the difference between an athlete's estimated NIL value and the amount a team agreed to pay them.
+While comparing the websites, he found several players with missing NIL valuations and differences in the contract amounts reported for the same player. His audit looks at how each website came up with its figures and what those numbers tell us about an athlete's earnings.
 
 - [Project README](Vedant/Vedant/README.md)
 - [Data Essay](Vedant/Vedant/data-essay.qmd)
 - [Final Dataset](Vedant/Vedant/data/nfl_2025_draft_valuation_to_contract.csv)
 - [Source Checks](Vedant/Vedant/data/source_checks.csv)
+- [Data Dictionary](Vedant/Vedant/data/field_dictionary.csv)
 - [Audit Write-Up](Vedant/Vedant/audit.md)
 - [Jupyter Notebook](Vedant/Vedant/notebooks/valuation_to_contract_audit.ipynb)
 - [All Project Files](Vedant/Vedant/)
 
 ## How Our Projects Connect
 
-Each of our projects looks at a different part of college sports finances. Brayden looked at where the money comes from, Abhinav looked at where the money goes, Chenglin looked at payments between schools and Vedant looked at how college athletes' NIL valuations compare to their NFL contracts.
+When we started sharing our findings with each other, we realized we were running into some of the same problems even though we were working with different types of financial information.
 
-We noticed some similar problems across our individual projects. Brayden found differences in the financial totals reported by different sources, Abhinav found spending categories that grouped several different expenses together, Chenglin found missing payment information and Vedant found differences in how websites reported player valuations and contract amounts.
+For example, Brayden found a difference of around $20 million between the athletic revenue Illinois reported through EADA and Knight-Newhouse. Abhinav ran into a similar problem when comparing Illinois's expenses and found a difference of over $15 million between the same two sources.
 
-These findings helped us understand why we needed to look at where our data came from and what the numbers meant before making comparisons.
+Chenglin had difficulties finding records showing whether schools received the amounts reported in news articles. Vedant also had to figure out why two websites sometimes listed different amounts for the same NFL contract.
 
-## Scholarly Context
+One thing we all took away from our research was how easy it would have been to collect the numbers from the first website we found and use them without looking any further. Going back through the reports and comparing different sources helped us understand what we were looking at and what we still couldn't explain.
 
-Cheslock and Knight (2015) looked at the differences in revenue and spending across college athletic departments and how these differences affect universities and their students. This connects to both Brayden's and Abhinav's projects because they looked at how schools bring in money and how they spend it.
+## How Our Readings Helped With Our Research
 
-Delaney and Kearney (2022) discussed college sports television networks and their relationship with institutional subsidies. This connects to Brayden's research on where athletic departments get their money.
+Some of the readings we used throughout the semester helped us better understand the financial information we were collecting and why schools sometimes reported similar expenses and revenue differently.
 
-Jones (2020) studied college athletics financial data using Benford's Law. This connects to our projects because we used code to check financial data but also had to look at the original sources to understand the results.
+Cheslock and Knight (2015) looked at how differences in athletic revenue and spending affect universities and their students. Delaney and Kearney (2022) looked more specifically at college sports television networks and how they affect the financial support athletic departments receive. Both readings helped us understand where schools get their money and why some athletic programs rely more heavily on university funding than others.
 
-Lawrence, Gabriel and Tuttle (2010) and Smith, Burt and Gentile (2019) discussed how athletic departments organize and divide shared expenses. These readings helped explain why schools might report different expenses even when they spend their money in similar ways.
+Lawrence, Gabriel and Tuttle (2010) and Smith, Burt and Gentile (2019) discussed how athletic departments divide shared expenses between different sports. This came up in Abhinav's research when he found over $23 million in overhead expenses at Illinois without a specific sport listed.
 
-Ballou and Nordstrom (2020) and Faure and Cranor (2010) looked at guarantee games and the risks involved for athletes on smaller teams. These readings connect to Chenglin's project because guarantee games involve more than the payment amount and final score.
+Jones (2020) used Benford's Law to look for unusual patterns in college athletics financial data. We thought about this reading when checking our own datasets because passing a computational check didn't necessarily mean every number reported by a school was accurate.
 
-Toma (2010) discussed why universities invest in college athletics and how their decisions relate to institutional goals. This provides more context for understanding the financial decisions schools make.
+Ballou and Nordstrom (2020) and Faure and Cranor (2010) looked at guarantee games and some of the risks smaller football programs take when agreeing to play larger schools. Toma (2010) also discussed why universities choose to invest in athletics. These readings helped explain some of the reasons schools make financial decisions that might seem unusual when looking at the numbers alone.
 
-Penrose (2023) discussed the difficulty of determining a fair market value for NIL. This connects to Vedant's project because the NIL valuations he collected are estimates rather than amounts athletes were paid.
+Penrose (2023) discussed the difficulty of determining a fair market value for NIL. This came up in Vedant's project when comparing estimated NIL valuations with the amounts listed in NFL contracts.
 
-Gitelman (2013) and D'Ignazio and Klein (2020) discussed the importance of understanding how data is collected and the context behind the numbers. This connects to our projects because we all had to make decisions about how to organize and interpret our financial data.
+Gitelman (2013) and D'Ignazio and Klein (2020) discuss how people's decisions influence the way data is collected and presented. Throughout our projects, we each had to decide which records to include, how to organize our information and what to do when something was missing. Those decisions affected the comparisons we were able to make.
 
-More information about how we used these readings is included in our individual projects.
+We go into more detail about the readings and how we used them in our individual projects.
 
 ## Collective Principles
 
-Based on the research and discussions leading up to our group presentation, we came up with four principles for working with college sports financial data.
+After going through our individual datasets and discussing some of the problems we ran into, we came up with four principles we would recommend to anyone working with college sports financial data.
 
 ### 1. Understand Who's Paying and Where the Money Goes
 
-Before looking at financial totals, we think it's important to understand who is paying the money, who is receiving it and what the money is being used for. One spending category might include several different types of expenses.
+When looking at how much a school spends, we recommend going through the individual expenses whenever possible. For example, Illinois reported almost $48 million under facilities, debt service and equipment in 2024. After looking at the original financial report, we found over half of that amount went toward overhead and administration. Even with the additional information, we still couldn't identify everyone who received the money.
 
 ### 2. Understand What the Numbers Mean Before Comparing Them
 
-Different sources might report different numbers for the same school or athlete. Before comparing those numbers, it's important to understand what each source includes and how the data was collected.
+Before comparing financial information from different sources, researchers should check which expenses or revenue categories each source includes and which time period the numbers cover. We found several examples where two sources reported different totals for the same school and year. Looking at the reporting instructions and original documents helped explain some of those differences.
 
 ### 3. Explain What's Missing From the Data
 
-Missing information should be documented instead of ignored or treated as zero. We came across several examples where information was unavailable or where a source did not provide enough detail to explain a number.
+We recommend keeping track of missing information and explaining why certain amounts are unavailable whenever possible. For example, Knight-Newhouse didn't have 2025 athletic financial totals available for Northwestern or USC in the profiles we used. Entering zero for those schools would have made their financial information misleading, so we left those amounts blank.
 
 ### 4. Use Coding to Check the Data, But Don't Rely on It for Everything
 
-We used code to check our datasets and make comparisons, but we also needed to go through the original sources. Passing a data check doesn't always mean the reported numbers are accurate or tell the full story.
+We used Python throughout our projects to check for duplicate records, missing information and differences between our datasets and the figures we collected. One example of why we still needed to review the original sources was Purdue's football spending. The spending table showed a 100% decrease, even though Purdue's individual profile showed the school spent over $31 million that year. Our code confirmed the original table was copied correctly, but we had to go back to the website to figure out what happened.
 
-Abhinav, Brayden and Chenglin explained these principles in more detail during the final group presentation on December 8 and in the written group principles.
+Abhinav, Brayden and Chenglin presented these four principles in class on December 8, 2026. Our written group principles include more examples from our projects, how we developed each principle and what we would recommend future researchers do when working with similar financial records.
 
 - [Written Collective Principles](Group%20Principles/Group-Principles.md)
 - [Final Group Presentation](Group%20Principles/)
 
 ## Group Collaboration and Work Log
 
-Each group member was responsible for their own dataset, audit and data essay.
+At the beginning of the semester, we divided up our research based on which parts of college sports finances we were most interested in. Each group member was responsible for collecting their own data, completing an audit and writing an individual data essay.
 
-Abhinav, Brayden and Chenglin communicated through the group chat and during class. They shared their findings and used examples from their individual projects to come up with the four collective principles. They also worked together on the final slideshow, divided up the speaking parts and practiced before the presentation.
+Abhinav, Brayden and Chenglin worked together during class and through the group chat to develop the four collective principles. They shared examples from their research, put together the slideshow and reviewed each other's work before the presentation.
 
-Our work log includes the dates of our meetings, what we worked on, the decisions we made and who contributed to each part of the group project.
+Our group work log includes when we met, what we discussed, the decisions we made and who worked on each part of the project.
 
 [Group Work Log](group-work-log.md)
 
 ## Repository Organization
 
-We organized our GitHub repository so someone interested in our research would be able to find the individual projects and group materials.
+Each group member has a separate folder containing their individual research and project files. We kept our group principles, presentation and work log together in the main repository so they're easy to find.
 
-- [Brayden](Brayden/): Athletic revenue data, audit, essay, code and documentation.
-- [Abhinav](Abhinav/): Athletic spending data, audit, essay, code and documentation.
-- [Chenglin](Chenglin/): Guarantee games research and project files.
-- [Vedant](Vedant/Vedant/): NIL valuations, NFL contracts, audit, essay, code and documentation.
-- [Group Principles](Group%20Principles/): Our written collective principles and final presentation.
-- [Group Work Log](group-work-log.md): A record of our meetings, decisions and individual contributions.
-- [License](LICENSE): Information about how our work should be reused.
+| Folder or File | What's Inside |
+|---|---|
+| [Brayden](Brayden/) | Athletic revenue data, financial reporting audit, essay, code and documentation |
+| [Abhinav](Abhinav/) | Athletic spending data, financial reporting audit, essay, code and documentation |
+| [Chenglin](Chenglin/) | Guarantee games research, payment information and supporting files |
+| [Vedant](Vedant/Vedant/) | NIL valuations, NFL contract comparisons, audit, essay, code and documentation |
+| [Group Principles](Group%20Principles/) | Our written group principles and the eight slides from our final presentation |
+| [Group Work Log](group-work-log.md) | Meeting dates, decisions and individual contributions |
+| [Instructor Feedback](instructor_feedback_milestone1.md) | Feedback we received on our original group topic and research plans |
+| [License](LICENSE) | Information about sharing and reusing our work |
 
-## Reusing Our Work
+## How to Use Our Data
 
-Each individual project folder contains more information about the data sources, how the datasets were created, how to run the code and what limitations to keep in mind when using the data.
+If you're interested in one of our projects, we recommend starting with the README in that person's folder. Each of us worked with different sources and made different decisions about how to organize our data.
 
-We would recommend reading the individual documentation and our collective principles before using the datasets to make new comparisons.
+The CSV files contain the data we collected and the results of our comparisons. The Python scripts and Jupyter notebooks show how we checked our work, calculated differences and created our visualizations. Instructions for running the code are included in the individual project documentation.
 
-Our original writing, figures and data contributions are licensed under CC BY 4.0. Our original code is licensed under the MIT License. Anyone reusing our work should give credit to the original authors and explain any changes they make.
+There are a few things we would recommend keeping in mind when using our data:
 
-Data collected from outside sources is still subject to the original source's terms.
+- Check which schools, athletes, games and years are included in each dataset.
+- Read how the original source defines each financial category before comparing amounts.
+- Keep missing amounts separate from reported zeros.
+- Check for overlapping expenses before adding spending totals together.
+- Keep estimated values, reported payments and confirmed payments separate.
+- Check whether the amounts have been adjusted for inflation when comparing different years.
+- Review the limitations we included in our individual documentation before using the data for another project.
 
-[Group License](LICENSE)
+## License and Reuse
+
+Our original writing, figures, presentation materials and data contributions are covered by the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Our original Python scripts and code in Jupyter notebooks are covered by the MIT License.
+
+Anyone using our work should credit the original authors, include the appropriate license information and explain any changes they make. We also recommend citing the individual dataset or essay being used.
+
+The financial reports, databases, news articles and other outside sources we used still have their own terms of use.
+
+[View Our Full Repository License](LICENSE)
 
 ## Sources
 
@@ -184,7 +210,6 @@ Toma, J. D. (2010). Intercollegiate athletics, institutional aspirations, and wh
 - [Knight-Newhouse 2024 Athletic Expenses](https://knightnewhousedata.org/reports/58d7a6f8)
 - [Knight-Newhouse Football Spending Comparison](https://knightnewhousedata.org/reports/3c45c499)
 - [Equity in Athletics Data Analysis (EADA)](https://ope.ed.gov/athletics/)
-- [ProPublica - Big Ten Conference Form 990](https://projects.propublica.org/nonprofits/organizations/363640583/202641209349301874/full)
 - [University of Illinois FY2024 NCAA Financial Report](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fightingillini.com/documents/2025/1/23/UIUC_NCAA_Report_Final_1.15.25.pdf)
 - [University of Illinois FY2025 NCAA Financial Report (Revised)](https://fightingillini.com/documents/download/2026/1/29/FY25_IL_NCAA_Full_Report__Revised_1-22-26_.pdf#page=92)
 - [University of Illinois FY2025 Statement of Revenues and Expenses](https://fightingillini.com/documents/download/2026/2/13/FY25_AUP_-_Final_6_30_25.pdf)
@@ -198,4 +223,4 @@ Toma, J. D. (2010). Intercollegiate athletics, institutional aspirations, and wh
 - [Over the Cap](https://overthecap.com/)
 - [2025 NFL Draft](https://en.wikipedia.org/wiki/2025_NFL_draft)
 
-More detailed information about our sources is included in our individual READMEs and data essays.
+More information about our sources and how we used them is available in our individual READMEs and data essays.
