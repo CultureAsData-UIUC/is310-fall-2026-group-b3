@@ -10,7 +10,7 @@ At first, I thought I would mainly be comparing how much each school spent. As I
 
 ## Project Files
 
-- [Data Essay](data-essay.qmd): My final essay explaining my research, findings and what I learned throughout the project.
+- [Data Essay](data-essay.qmd): My final essay explaining my research, findings and what I learned throughout the project
 - [Athletic Spending Dataset](athletic_spending.csv): My final dataset containing 122 spending records.
 - [Source Checks](source_checks.csv): The comparisons I made between my dataset and the saved source figures.
 - [Report Lines](report_lines.csv): The individual financial report lines I used for some of my comparisons.
