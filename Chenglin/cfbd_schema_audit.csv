@@ -1,0 +1,22 @@
+custom_field,custom_meaning,cfbd_equivalent,relationship,audit_note
+season,Football season,season,direct,Direct season-year equivalent.
+game_date,Date the game was played,startDate,direct,Date is represented inside CFBD's start timestamp.
+home_team,Hosting institution,homeTeam,direct,Direct team-name equivalent.
+away_team,Visiting institution,awayTeam,direct,Direct team-name equivalent.
+home_level,Home subdivision classification,homeClassification,direct,Direct classification equivalent.
+away_level,Away subdivision classification,awayClassification,direct,Direct classification equivalent.
+location,City and state of game,venue,partial,CFBD stores venue name; this is not the same representation as city/state.
+home_score,Home final points,homePoints,direct,Direct final-score equivalent.
+away_score,Away final points,awayPoints,direct,Direct final-score equivalent.
+score_difference,Absolute final-score margin,homePoints + awayPoints,derived,Can be computed from CFBD final points but is not a separate Games field.
+contract_amount_usd,Amount stated in contract-based evidence,,absent,No guarantee-payment contract amount field in documented Games schema.
+reported_amount_usd,Amount reported by a journalist/secondary source,,absent,No reported guarantee-payment field in documented Games schema.
+actual_payment_evidence,Evidence money was transferred,,absent,No completed-transfer evidence field in documented Games schema.
+payment_status,Type/status of financial evidence,,absent,No guarantee-payment evidence-status field.
+contract_date,Date a contract was executed,,absent,No matchup guarantee contract-date field.
+cancellation_terms,Relevant cancellation language,,absent,No guarantee-contract terms field.
+payout_source_type,Type of source supporting payout,,absent,No payout-provenance field.
+payout_source_url,URL supporting payout figure,,absent,No payout-source URL field.
+game_source_url,URL used to verify custom game record,,absent,CFBD is itself a source; Games schema does not store this custom provenance field.
+notes,Context that does not fit numeric fields,notes,partial,"Same field label exists, but CFBD game notes are not designed for payout provenance/uncertainty."
+uncertainty_notes,Unresolved evidence questions/limits,,absent,No dedicated financial uncertainty field.
