@@ -47,14 +47,20 @@ One of the things he noticed was how many different expenses schools grouped int
 
 ### Chenglin Chu - Guarantee Games
 
-Chenglin's project focuses on guarantee games, where one school pays another school to play them. He looked at games between FBS and FCS schools during the 2024 college football season and how much the visiting schools were expected to receive.
+Chenglin's project focuses on guarantee games between FBS and FCS schools during the 2024 college football season. His final custom dataset includes 50 games and 21 fields documenting sporting results, financial evidence, source provenance and uncertainty.
 
-Most college football databases include information about the teams, game dates and final scores. Finding information about the payments behind those games was more difficult. His audit looks at how much payment information was publicly available and whether the amounts reported in news articles were supported by contracts or other financial records.
+His audit compares the custom dataset with the documented CollegeFootballData (CFBD) Games schema. Of the 21 custom fields, 10 have no direct counterpart in the CFBD schema. The project also distinguishes reported payouts, contract-based amounts and independently confirmed payments.
 
 - [Project README](Chenglin/README.md)
-- [Dataset](Chenglin/guarantee_games.csv)
+- [Data Essay](Chenglin/data-essay.qmd)
+- [Final Dataset](Chenglin/guarantee_games.csv)
+- [Audit Write-Up](Chenglin/cfbd_audit.md)
+- [Schema Audit Data](Chenglin/cfbd_schema_audit.csv)
+- [Jupyter Notebook](Chenglin/cfbd_audit.ipynb)
+- [Python Audit Script](Chenglin/cfbd_audit.py)
+- [Dataset Validation Script](Chenglin/check_dataset.py)
+- [Visualizations](Chenglin/images/)
 - [All Project Files](Chenglin/)
-
 ### Vedant Patel - NIL Valuations and NFL Contracts
 
 Vedant wanted to see how college athletes' NIL valuations compared to the contracts they signed after entering the NFL. He collected information on the first 50 players selected in the 2025 NFL Draft using On3, Spotrac and Over the Cap.
