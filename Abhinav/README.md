@@ -42,6 +42,8 @@ Some of the main sources I used were:
 
 I started by collecting the 2024 athletic spending figures for Illinois and Purdue from Knight-Newhouse. I wanted to compare two public Big Ten schools using the same spending categories. I then collected football spending figures from 2023 and 2024 and football coaching expenses from 2020 through 2025.
 
+When I went through the Knight-Newhouse tables, I recorded the school names, spending categories, dollar amounts and source links. I then organized those figures into individual records, with each row representing one spending amount or missing entry for a particular school, year and source. I chose CSV because most of the information I collected followed the same structure, and I wanted to be able to work with the data in Python and share it with someone else without requiring specific spreadsheet software.
+
 I organized the data into a CSV and kept the original category names, dollar amounts and source links. I gave each row its own record ID so I could match the numbers in my dataset with the numbers I was checking from the sources.
 
 I originally had 86 records in my dataset. I later added 36 records from our group's financial dataset so I could compare the 2025 athletic department expenses reported by EADA and Knight-Newhouse.
